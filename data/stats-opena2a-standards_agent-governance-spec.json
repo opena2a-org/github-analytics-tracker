@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-11-28T06:04:59.503Z",
+  "lastUpdated": "2026-11-29T06:04:58.896Z",
   "repository": "opena2a-standards/agent-governance-spec",
   "stats": {
     "allTime": {
       "views": 876,
-      "clones": 3413
+      "clones": 3479
     },
     "recent14Days": {
       "views": 6,
       "viewsUnique": 2,
-      "clones": 357,
+      "clones": 375,
       "clonesUnique": 60
     },
     "stars": 2,

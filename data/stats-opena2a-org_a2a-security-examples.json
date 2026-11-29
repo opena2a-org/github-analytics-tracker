@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-11-28T06:04:59.503Z",
+  "lastUpdated": "2026-11-29T06:04:58.895Z",
   "repository": "opena2a-org/a2a-security-examples",
   "stats": {
     "allTime": {
       "views": 659,
-      "clones": 1729
+      "clones": 1736
     },
     "recent14Days": {
-      "views": 38,
+      "views": 32,
       "viewsUnique": 13,
-      "clones": 95,
-      "clonesUnique": 36
+      "clones": 91,
+      "clonesUnique": 31
     },
     "stars": 3,
     "forks": 1

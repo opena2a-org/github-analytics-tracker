@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-11-28T06:04:59.504Z",
+  "lastUpdated": "2026-11-29T06:04:58.899Z",
   "repository": "opena2a-standards/aiis-signatures",
   "stats": {
     "allTime": {
-      "views": 203,
-      "clones": 1313
+      "views": 208,
+      "clones": 1315
     },
     "recent14Days": {
-      "views": 16,
-      "viewsUnique": 8,
-      "clones": 64,
-      "clonesUnique": 16
+      "views": 21,
+      "viewsUnique": 10,
+      "clones": 62,
+      "clonesUnique": 14
     },
     "stars": 1,
     "forks": 0
