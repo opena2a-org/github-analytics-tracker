@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-11-30T06:06:16.311Z",
+  "lastUpdated": "2026-12-01T06:06:06.304Z",
   "repository": "opena2a-standards/agent-trust-protocol",
   "stats": {
     "allTime": {
       "views": 732,
-      "clones": 3514
+      "clones": 3516
     },
     "recent14Days": {
-      "views": 57,
-      "viewsUnique": 8,
-      "clones": 319,
-      "clonesUnique": 55
+      "views": 56,
+      "viewsUnique": 7,
+      "clones": 283,
+      "clonesUnique": 46
     },
     "stars": 2,
     "forks": 0
