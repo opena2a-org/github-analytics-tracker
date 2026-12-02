@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-01T06:06:06.307Z",
+  "lastUpdated": "2026-12-02T06:06:03.369Z",
   "repository": "opena2a-org/damn-vulnerable-ai-agent",
   "stats": {
     "allTime": {
-      "views": 9853,
-      "clones": 9824
+      "views": 9880,
+      "clones": 9847
     },
     "recent14Days": {
-      "views": 268,
-      "viewsUnique": 167,
-      "clones": 552,
-      "clonesUnique": 185
+      "views": 270,
+      "viewsUnique": 172,
+      "clones": 480,
+      "clonesUnique": 192
     },
     "stars": 152,
     "forks": 59
