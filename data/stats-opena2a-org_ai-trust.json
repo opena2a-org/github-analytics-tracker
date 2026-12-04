@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-03T06:06:06.014Z",
+  "lastUpdated": "2026-12-04T06:05:03.972Z",
   "repository": "opena2a-org/ai-trust",
   "stats": {
     "allTime": {
-      "views": 1248,
-      "clones": 9898
+      "views": 1249,
+      "clones": 10108
     },
     "recent14Days": {
-      "views": 33,
+      "views": 28,
       "viewsUnique": 16,
-      "clones": 1799,
-      "clonesUnique": 44
+      "clones": 1982,
+      "clonesUnique": 47
     },
     "stars": 4,
     "forks": 2
