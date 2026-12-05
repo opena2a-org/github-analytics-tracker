@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-04T06:05:03.975Z",
+  "lastUpdated": "2026-12-05T06:04:59.403Z",
   "repository": "opena2a-org/three-party-demo",
   "stats": {
     "allTime": {
       "views": 26,
-      "clones": 522
+      "clones": 544
     },
     "recent14Days": {
       "views": 7,
       "viewsUnique": 6,
-      "clones": 354,
-      "clonesUnique": 33
+      "clones": 95,
+      "clonesUnique": 41
     },
     "stars": 1,
     "forks": 1

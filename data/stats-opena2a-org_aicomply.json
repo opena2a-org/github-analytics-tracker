@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-04T06:05:03.972Z",
+  "lastUpdated": "2026-12-05T06:04:59.402Z",
   "repository": "opena2a-org/aicomply",
   "stats": {
     "allTime": {
-      "views": 844,
-      "clones": 4766
+      "views": 845,
+      "clones": 4880
     },
     "recent14Days": {
-      "views": 69,
+      "views": 70,
       "viewsUnique": 10,
-      "clones": 1186,
-      "clonesUnique": 172
+      "clones": 1293,
+      "clonesUnique": 210
     },
     "stars": 1,
     "forks": 1
