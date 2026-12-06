@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-05T06:04:59.403Z",
+  "lastUpdated": "2026-12-06T06:04:54.550Z",
   "repository": "opena2a-standards/aap-conformance",
   "stats": {
     "allTime": {
       "views": 260,
-      "clones": 2364
+      "clones": 2367
     },
     "recent14Days": {
-      "views": 18,
-      "viewsUnique": 11,
-      "clones": 134,
+      "views": 12,
+      "viewsUnique": 5,
+      "clones": 111,
       "clonesUnique": 18
     },
     "stars": 1,

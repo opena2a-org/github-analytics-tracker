@@ -1,28 +1,28 @@
 {
-  "lastUpdated": "2026-12-05T06:04:59.531Z",
+  "lastUpdated": "2026-12-06T06:04:54.668Z",
   "total": {
-    "adoption": 733370,
-    "adoptionExCrypto": 708670,
-    "downloads": 1151296,
-    "downloadsExCrypto": 1117861,
-    "npm": 568497,
-    "pypi": 43207,
-    "cloneUniques": 9266,
-    "clones": 427192,
-    "docker": 107215,
+    "adoption": 736646,
+    "adoptionExCrypto": 711889,
+    "downloads": 1155702,
+    "downloadsExCrypto": 1122210,
+    "npm": 571068,
+    "pypi": 43254,
+    "cloneUniques": 9271,
+    "clones": 428327,
+    "docker": 107868,
     "hf": 5185,
-    "views": 68838,
+    "views": 68913,
     "stars": 473,
     "repos": 50,
     "npmPackages": 41,
-    "chromeUsers": 28,
+    "chromeUsers": 30,
     "chromeExtensions": 1,
     "telemetry": {
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "totalInstalls": null,
-      "wau": 102,
-      "mau": 424,
-      "engagedMau": 64,
+      "wau": 115,
+      "mau": 421,
+      "engagedMau": 65,
       "withheld": {
         "below": 10,
         "label": "fewer than 10"
@@ -33,16 +33,16 @@
     }
   },
   "excludingCrypto": {
-    "npm": 565898,
-    "pypi": 21212,
-    "cloneUniques": 9160,
-    "clones": 418351,
-    "docker": 107215,
-    "downloads": 1117861
+    "npm": 568422,
+    "pypi": 21249,
+    "cloneUniques": 9165,
+    "clones": 419486,
+    "docker": 107868,
+    "downloads": 1122210
   },
   "series": {
     "downloads": {
-      "value": 1151296,
+      "value": 1155702,
       "scope": "tracked-orgs",
       "includesCryptoServe": true,
       "method": "gross-sum",
@@ -51,42 +51,42 @@
         "npm": {
           "kind": "daily-rows",
           "first": "2025-01-28",
-          "asOf": "2026-12-04"
+          "asOf": "2026-12-05"
         },
         "pypi": {
           "kind": "daily-rows",
           "first": "2026-02-02",
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-05",
           "note": "pypistats serves 180 days; rows before the first collection are unrecoverable, no backfill exists"
         },
         "docker": {
           "kind": "cumulative-snapshot",
           "firstSnapshot": "2026-02-22",
-          "asOf": "2026-12-05"
+          "asOf": "2026-12-06"
         },
         "huggingface": {
           "kind": "cumulative-snapshot",
           "firstSnapshot": "2026-06-02",
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-06",
           "gaps": []
         },
         "clones": {
           "kind": "daily-rows",
           "first": "2025-10-24",
-          "asOf": "2026-12-04"
+          "asOf": "2026-12-05"
         }
       },
       "components": {
-        "npm": 568497,
-        "pypi": 43207,
-        "docker": 107215,
+        "npm": 571068,
+        "pypi": 43254,
+        "docker": 107868,
         "huggingface": 5185,
-        "clones": 427192
+        "clones": 428327
       },
       "status": "ok"
     },
     "downloadsExCrypto": {
-      "value": 1117861,
+      "value": 1122210,
       "scope": "tracked-orgs-ex-cryptoserve",
       "includesCryptoServe": false,
       "method": "gross-sum",
@@ -95,42 +95,42 @@
         "npm": {
           "kind": "daily-rows",
           "first": "2025-01-28",
-          "asOf": "2026-12-04"
+          "asOf": "2026-12-05"
         },
         "pypi": {
           "kind": "daily-rows",
           "first": "2026-02-02",
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-05",
           "note": "pypistats serves 180 days; rows before the first collection are unrecoverable, no backfill exists"
         },
         "docker": {
           "kind": "cumulative-snapshot",
           "firstSnapshot": "2026-02-22",
-          "asOf": "2026-12-05"
+          "asOf": "2026-12-06"
         },
         "huggingface": {
           "kind": "cumulative-snapshot",
           "firstSnapshot": "2026-06-02",
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-06",
           "gaps": []
         },
         "clones": {
           "kind": "daily-rows",
           "first": "2025-10-24",
-          "asOf": "2026-12-04"
+          "asOf": "2026-12-05"
         }
       },
       "components": {
-        "npm": 565898,
-        "pypi": 21212,
-        "docker": 107215,
+        "npm": 568422,
+        "pypi": 21249,
+        "docker": 107868,
         "huggingface": 5185,
-        "clones": 418351
+        "clones": 419486
       },
       "status": "ok"
     },
     "adoption": {
-      "value": 733370,
+      "value": 736646,
       "scope": "tracked-orgs",
       "includesCryptoServe": true,
       "method": "mixed-window-sum",
@@ -139,42 +139,42 @@
         "npm": {
           "kind": "daily-rows",
           "first": "2025-01-28",
-          "asOf": "2026-12-04"
+          "asOf": "2026-12-05"
         },
         "pypi": {
           "kind": "daily-rows",
           "first": "2026-02-02",
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-05",
           "note": "pypistats serves 180 days; rows before the first collection are unrecoverable, no backfill exists"
         },
         "docker": {
           "kind": "cumulative-snapshot",
           "firstSnapshot": "2026-02-22",
-          "asOf": "2026-12-05"
+          "asOf": "2026-12-06"
         },
         "huggingface": {
           "kind": "cumulative-snapshot",
           "firstSnapshot": "2026-06-02",
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-06",
           "gaps": []
         },
         "cloneUniques": {
           "kind": "rolling-14-day-snapshot",
           "firstSnapshot": "2026-02-22",
-          "asOf": "2026-12-05"
+          "asOf": "2026-12-06"
         }
       },
       "components": {
-        "npm": 568497,
-        "pypi": 43207,
-        "docker": 107215,
+        "npm": 571068,
+        "pypi": 43254,
+        "docker": 107868,
         "huggingface": 5185,
-        "cloneUniques": 9266
+        "cloneUniques": 9271
       },
       "status": "ok"
     },
     "adoptionExCrypto": {
-      "value": 708670,
+      "value": 711889,
       "scope": "tracked-orgs-ex-cryptoserve",
       "includesCryptoServe": false,
       "method": "mixed-window-sum",
@@ -183,37 +183,37 @@
         "npm": {
           "kind": "daily-rows",
           "first": "2025-01-28",
-          "asOf": "2026-12-04"
+          "asOf": "2026-12-05"
         },
         "pypi": {
           "kind": "daily-rows",
           "first": "2026-02-02",
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-05",
           "note": "pypistats serves 180 days; rows before the first collection are unrecoverable, no backfill exists"
         },
         "docker": {
           "kind": "cumulative-snapshot",
           "firstSnapshot": "2026-02-22",
-          "asOf": "2026-12-05"
+          "asOf": "2026-12-06"
         },
         "huggingface": {
           "kind": "cumulative-snapshot",
           "firstSnapshot": "2026-06-02",
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-06",
           "gaps": []
         },
         "cloneUniques": {
           "kind": "rolling-14-day-snapshot",
           "firstSnapshot": "2026-02-22",
-          "asOf": "2026-12-05"
+          "asOf": "2026-12-06"
         }
       },
       "components": {
-        "npm": 565898,
-        "pypi": 21212,
-        "docker": 107215,
+        "npm": 568422,
+        "pypi": 21249,
+        "docker": 107868,
         "huggingface": 5185,
-        "cloneUniques": 9160
+        "cloneUniques": 9165
       },
       "status": "ok"
     }
@@ -270,7 +270,7 @@
     "asOf": null
   },
   "momentum": {
-    "asOf": "2026-12-05",
+    "asOf": "2026-12-06",
     "method": "Growth is (current - previous) / previous over two adjacent windows of equal length (wow 7 days, mom 30, qoq 90) ending at each series' anchor, the latest collected day with data. Daily-row series sum daily counts; snapshot series take the running total at the window end minus the total the day before the window starts; the count an entity already had on the day it was first collected is reported as carriedIn, not as growth. Acceleration compares this week's growth rate with last week's. CAGR compares the earliest complete window starting at the first day with a non-zero value with the current one and is published only when they are at least a year apart. A figure that cannot be measured is null with a reason; nothing is estimated.",
     "windows": {
       "wow": 7,
@@ -279,27 +279,27 @@
     },
     "snapshot": {
       "direction": "falling",
-      "downloadsWowGrowthPct": -61.78,
-      "downloadsMomGrowthPct": 3.72,
-      "downloadsQoqGrowthPct": 227.62,
+      "downloadsWowGrowthPct": -71.37,
+      "downloadsMomGrowthPct": 8.07,
+      "downloadsQoqGrowthPct": 235.2,
       "sources": {
         "npm": {
-          "wowGrowthPct": -59.88,
+          "wowGrowthPct": -72.73,
           "direction": "falling",
           "accelerating": "falling"
         },
         "pypi": {
-          "wowGrowthPct": 49.23,
+          "wowGrowthPct": 25.69,
           "direction": "rising",
           "accelerating": "rising"
         },
         "clones": {
-          "wowGrowthPct": -67.97,
+          "wowGrowthPct": -71.72,
           "direction": "falling",
           "accelerating": "falling"
         },
         "docker": {
-          "wowGrowthPct": 66.17,
+          "wowGrowthPct": 332.86,
           "direction": "rising",
           "accelerating": "rising"
         },
@@ -309,41 +309,41 @@
           "accelerating": "flat"
         },
         "stars": {
-          "wowGrowthPct": 33.33,
-          "direction": "rising",
+          "wowGrowthPct": 0,
+          "direction": "flat",
           "accelerating": "rising"
         }
       }
     },
     "downloads": {
       "wow": {
-        "current": 72203,
-        "previous": 188913,
-        "growthPct": -61.78,
+        "current": 58356,
+        "previous": 203822,
+        "growthPct": -71.37,
         "days": 7,
         "anchors": {
-          "npm": "2026-12-03",
-          "pypi": "2026-12-04",
-          "clones": "2026-12-04",
-          "docker": "2026-12-05",
-          "huggingface": "2026-12-05"
+          "npm": "2026-12-04",
+          "pypi": "2026-12-05",
+          "clones": "2026-12-05",
+          "docker": "2026-12-06",
+          "huggingface": "2026-12-06"
         },
         "components": {
           "npm": {
-            "current": 50656,
-            "previous": 126274
+            "current": 38129,
+            "previous": 139808
           },
           "pypi": {
-            "current": 973,
-            "previous": 652
+            "current": 910,
+            "previous": 724
           },
           "clones": {
-            "current": 19678,
-            "previous": 61445
+            "current": 17800,
+            "previous": 62936
           },
           "docker": {
-            "current": 894,
-            "previous": 538
+            "current": 1515,
+            "previous": 350
           },
           "huggingface": {
             "current": 2,
@@ -353,73 +353,73 @@
         "excluded": {}
       },
       "mom": {
-        "current": 313019,
-        "previous": 301803,
-        "growthPct": 3.72,
+        "current": 313042,
+        "previous": 289668,
+        "growthPct": 8.07,
         "days": 30,
         "anchors": {
-          "npm": "2026-12-03",
-          "pypi": "2026-12-04",
-          "clones": "2026-12-04",
-          "docker": "2026-12-05",
-          "huggingface": "2026-12-05"
+          "npm": "2026-12-04",
+          "pypi": "2026-12-05",
+          "clones": "2026-12-05",
+          "docker": "2026-12-06",
+          "huggingface": "2026-12-06"
         },
         "components": {
           "npm": {
-            "current": 200941,
-            "previous": 156700
+            "current": 201586,
+            "previous": 155926
           },
           "pypi": {
-            "current": 3500,
-            "previous": 2784
+            "current": 3486,
+            "previous": 2747
           },
           "clones": {
-            "current": 105753,
-            "previous": 95910
+            "current": 104645,
+            "previous": 94943
           },
           "docker": {
-            "current": 2809,
-            "previous": 46397
+            "current": 3309,
+            "previous": 36041
           },
           "huggingface": {
             "current": 16,
-            "previous": 12
+            "previous": 11
           }
         },
         "excluded": {}
       },
       "qoq": {
-        "current": 717449,
-        "previous": 218987,
-        "growthPct": 227.62,
+        "current": 721088,
+        "previous": 215122,
+        "growthPct": 235.2,
         "days": 90,
         "anchors": {
-          "npm": "2026-12-03",
-          "pypi": "2026-12-04",
-          "clones": "2026-12-04",
-          "docker": "2026-12-05",
-          "huggingface": "2026-12-05"
+          "npm": "2026-12-04",
+          "pypi": "2026-12-05",
+          "clones": "2026-12-05",
+          "docker": "2026-12-06",
+          "huggingface": "2026-12-06"
         },
         "components": {
           "npm": {
-            "current": 402700,
-            "previous": 77998
+            "current": 405013,
+            "previous": 76807
           },
           "pypi": {
-            "current": 9275,
-            "previous": 12295
+            "current": 9246,
+            "previous": 11743
           },
           "clones": {
-            "current": 229545,
-            "previous": 106884
+            "current": 230459,
+            "previous": 104828
           },
           "docker": {
-            "current": 75467,
-            "previous": 18782
+            "current": 75919,
+            "previous": 18645
           },
           "huggingface": {
-            "current": 462,
-            "previous": 3028
+            "current": 451,
+            "previous": 3099
           }
         },
         "excluded": {}
@@ -434,56 +434,56 @@
         },
         "first": "2025-01-28",
         "firstActive": "2026-01-30",
-        "anchor": "2026-12-03",
+        "anchor": "2026-12-04",
         "wow": {
-          "current": 50656,
-          "previous": 126274,
-          "growthPct": -59.88,
+          "current": 38129,
+          "previous": 139808,
+          "growthPct": -72.73,
           "window": {
             "current": {
-              "start": "2026-11-27",
-              "end": "2026-12-03"
+              "start": "2026-11-28",
+              "end": "2026-12-04"
             },
             "previous": {
-              "start": "2026-11-20",
-              "end": "2026-11-26"
+              "start": "2026-11-21",
+              "end": "2026-11-27"
             }
           }
         },
         "mom": {
-          "current": 200941,
-          "previous": 156700,
-          "growthPct": 28.23,
+          "current": 201586,
+          "previous": 155926,
+          "growthPct": 29.28,
           "window": {
             "current": {
-              "start": "2026-11-04",
-              "end": "2026-12-03"
+              "start": "2026-11-05",
+              "end": "2026-12-04"
             },
             "previous": {
-              "start": "2026-10-05",
-              "end": "2026-11-03"
+              "start": "2026-10-06",
+              "end": "2026-11-04"
             }
           }
         },
         "qoq": {
-          "current": 402700,
-          "previous": 77998,
-          "growthPct": 416.3,
+          "current": 405013,
+          "previous": 76807,
+          "growthPct": 427.31,
           "window": {
             "current": {
-              "start": "2026-09-05",
-              "end": "2026-12-03"
+              "start": "2026-09-06",
+              "end": "2026-12-04"
             },
             "previous": {
-              "start": "2026-06-07",
-              "end": "2026-09-04"
+              "start": "2026-06-08",
+              "end": "2026-09-05"
             }
           }
         },
         "acceleration": {
-          "currentWowPct": -59.88,
-          "priorWowPct": 1120.39,
-          "deltaPoints": -1180.27,
+          "currentWowPct": -72.73,
+          "priorWowPct": 1270.67,
+          "deltaPoints": -1343.4,
           "direction": "falling"
         },
         "cagr": {
@@ -495,9 +495,9 @@
             "value": 11476
           },
           "to": {
-            "start": "2026-11-04",
-            "end": "2026-12-03",
-            "value": 200941
+            "start": "2026-11-05",
+            "end": "2026-12-04",
+            "value": 201586
           },
           "years": 0.76,
           "reason": "span shorter than one year"
@@ -511,56 +511,56 @@
         },
         "first": "2026-02-02",
         "firstActive": "2026-02-02",
-        "anchor": "2026-12-04",
+        "anchor": "2026-12-05",
         "wow": {
-          "current": 973,
-          "previous": 652,
-          "growthPct": 49.23,
+          "current": 910,
+          "previous": 724,
+          "growthPct": 25.69,
           "window": {
             "current": {
-              "start": "2026-11-28",
-              "end": "2026-12-04"
+              "start": "2026-11-29",
+              "end": "2026-12-05"
             },
             "previous": {
-              "start": "2026-11-21",
-              "end": "2026-11-27"
+              "start": "2026-11-22",
+              "end": "2026-11-28"
             }
           }
         },
         "mom": {
-          "current": 3500,
-          "previous": 2784,
-          "growthPct": 25.72,
+          "current": 3486,
+          "previous": 2747,
+          "growthPct": 26.9,
           "window": {
             "current": {
-              "start": "2026-11-05",
-              "end": "2026-12-04"
+              "start": "2026-11-06",
+              "end": "2026-12-05"
             },
             "previous": {
-              "start": "2026-10-06",
-              "end": "2026-11-04"
+              "start": "2026-10-07",
+              "end": "2026-11-05"
             }
           }
         },
         "qoq": {
-          "current": 9275,
-          "previous": 12295,
-          "growthPct": -24.56,
+          "current": 9246,
+          "previous": 11743,
+          "growthPct": -21.26,
           "window": {
             "current": {
-              "start": "2026-09-06",
-              "end": "2026-12-04"
+              "start": "2026-09-07",
+              "end": "2026-12-05"
             },
             "previous": {
-              "start": "2026-06-08",
-              "end": "2026-09-05"
+              "start": "2026-06-09",
+              "end": "2026-09-06"
             }
           }
         },
         "acceleration": {
-          "currentWowPct": 49.23,
-          "priorWowPct": -28.82,
-          "deltaPoints": 78.05,
+          "currentWowPct": 25.69,
+          "priorWowPct": -16.3,
+          "deltaPoints": 41.99,
           "direction": "rising"
         },
         "cagr": {
@@ -572,9 +572,9 @@
             "value": 10002
           },
           "to": {
-            "start": "2026-11-05",
-            "end": "2026-12-04",
-            "value": 3500
+            "start": "2026-11-06",
+            "end": "2026-12-05",
+            "value": 3486
           },
           "years": 0.76,
           "reason": "span shorter than one year"
@@ -589,60 +589,60 @@
         },
         "first": "2025-10-24",
         "firstActive": "2025-10-24",
-        "anchor": "2026-12-04",
+        "anchor": "2026-12-05",
         "wow": {
-          "current": 19678,
-          "previous": 61445,
-          "growthPct": -67.97,
+          "current": 17800,
+          "previous": 62936,
+          "growthPct": -71.72,
           "window": {
             "current": {
-              "start": "2026-11-28",
-              "end": "2026-12-04"
+              "start": "2026-11-29",
+              "end": "2026-12-05"
             },
             "previous": {
-              "start": "2026-11-21",
-              "end": "2026-11-27"
+              "start": "2026-11-22",
+              "end": "2026-11-28"
             }
           }
         },
         "mom": {
-          "current": 105753,
-          "previous": 95910,
-          "growthPct": 10.26,
+          "current": 104645,
+          "previous": 94943,
+          "growthPct": 10.22,
           "window": {
             "current": {
-              "start": "2026-11-05",
-              "end": "2026-12-04"
+              "start": "2026-11-06",
+              "end": "2026-12-05"
             },
             "previous": {
-              "start": "2026-10-06",
-              "end": "2026-11-04"
+              "start": "2026-10-07",
+              "end": "2026-11-05"
             }
           }
         },
         "qoq": {
-          "current": 229545,
-          "previous": 106884,
-          "growthPct": 114.76,
+          "current": 230459,
+          "previous": 104828,
+          "growthPct": 119.84,
           "window": {
             "current": {
-              "start": "2026-09-06",
-              "end": "2026-12-04"
+              "start": "2026-09-07",
+              "end": "2026-12-05"
             },
             "previous": {
-              "start": "2026-06-08",
-              "end": "2026-09-05"
+              "start": "2026-06-09",
+              "end": "2026-09-06"
             }
           }
         },
         "acceleration": {
-          "currentWowPct": -67.97,
-          "priorWowPct": 397.09,
-          "deltaPoints": -465.06,
+          "currentWowPct": -71.72,
+          "priorWowPct": 403.65,
+          "deltaPoints": -475.37,
           "direction": "falling"
         },
         "cagr": {
-          "pct": 52684.85,
+          "pct": 52147.84,
           "basis": "trailing-30-day volume",
           "from": {
             "start": "2025-10-24",
@@ -650,9 +650,9 @@
             "value": 166
           },
           "to": {
-            "start": "2026-11-05",
-            "end": "2026-12-04",
-            "value": 105753
+            "start": "2026-11-06",
+            "end": "2026-12-05",
+            "value": 104645
           },
           "years": 1.03
         }
@@ -665,19 +665,19 @@
         },
         "first": "2026-02-22",
         "firstActive": "2026-02-22",
-        "anchor": "2026-12-05",
+        "anchor": "2026-12-06",
         "wow": {
-          "current": 894,
-          "previous": 538,
-          "growthPct": 66.17,
+          "current": 1515,
+          "previous": 350,
+          "growthPct": 332.86,
           "window": {
             "current": {
-              "start": "2026-11-29",
-              "end": "2026-12-05"
+              "start": "2026-11-30",
+              "end": "2026-12-06"
             },
             "previous": {
-              "start": "2026-11-22",
-              "end": "2026-11-28"
+              "start": "2026-11-23",
+              "end": "2026-11-29"
             }
           },
           "carriedIn": {
@@ -686,17 +686,17 @@
           }
         },
         "mom": {
-          "current": 2809,
-          "previous": 46397,
-          "growthPct": -93.95,
+          "current": 3309,
+          "previous": 36041,
+          "growthPct": -90.82,
           "window": {
             "current": {
-              "start": "2026-11-06",
-              "end": "2026-12-05"
+              "start": "2026-11-07",
+              "end": "2026-12-06"
             },
             "previous": {
-              "start": "2026-10-07",
-              "end": "2026-11-05"
+              "start": "2026-10-08",
+              "end": "2026-11-06"
             }
           },
           "carriedIn": {
@@ -705,17 +705,17 @@
           }
         },
         "qoq": {
-          "current": 75467,
-          "previous": 18782,
-          "growthPct": 301.8,
+          "current": 75919,
+          "previous": 18645,
+          "growthPct": 307.18,
           "window": {
             "current": {
-              "start": "2026-09-07",
-              "end": "2026-12-05"
+              "start": "2026-09-08",
+              "end": "2026-12-06"
             },
             "previous": {
-              "start": "2026-06-09",
-              "end": "2026-09-06"
+              "start": "2026-06-10",
+              "end": "2026-09-07"
             }
           },
           "carriedIn": {
@@ -724,9 +724,9 @@
           }
         },
         "acceleration": {
-          "currentWowPct": 66.17,
-          "priorWowPct": -30.85,
-          "deltaPoints": 97.02,
+          "currentWowPct": 332.86,
+          "priorWowPct": -61.2,
+          "deltaPoints": 394.06,
           "direction": "rising"
         },
         "cagr": {
@@ -737,10 +737,10 @@
             "value": 243
           },
           "to": {
-            "date": "2026-12-05",
-            "value": 107215
+            "date": "2026-12-06",
+            "value": 107868
           },
-          "years": 0.78,
+          "years": 0.79,
           "reason": "span shorter than one year"
         }
       },
@@ -752,19 +752,19 @@
         },
         "first": "2026-06-02",
         "firstActive": "2026-06-02",
-        "anchor": "2026-12-05",
+        "anchor": "2026-12-06",
         "wow": {
           "current": 2,
           "previous": 4,
           "growthPct": -50,
           "window": {
             "current": {
-              "start": "2026-11-29",
-              "end": "2026-12-05"
+              "start": "2026-11-30",
+              "end": "2026-12-06"
             },
             "previous": {
-              "start": "2026-11-22",
-              "end": "2026-11-28"
+              "start": "2026-11-23",
+              "end": "2026-11-29"
             }
           },
           "carriedIn": {
@@ -774,16 +774,16 @@
         },
         "mom": {
           "current": 16,
-          "previous": 12,
-          "growthPct": 33.33,
+          "previous": 11,
+          "growthPct": 45.45,
           "window": {
             "current": {
-              "start": "2026-11-06",
-              "end": "2026-12-05"
+              "start": "2026-11-07",
+              "end": "2026-12-06"
             },
             "previous": {
-              "start": "2026-10-07",
-              "end": "2026-11-05"
+              "start": "2026-10-08",
+              "end": "2026-11-06"
             }
           },
           "carriedIn": {
@@ -792,17 +792,17 @@
           }
         },
         "qoq": {
-          "current": 462,
-          "previous": 3028,
-          "growthPct": -84.74,
+          "current": 451,
+          "previous": 3099,
+          "growthPct": -85.45,
           "window": {
             "current": {
-              "start": "2026-09-07",
-              "end": "2026-12-05"
+              "start": "2026-09-08",
+              "end": "2026-12-06"
             },
             "previous": {
-              "start": "2026-06-09",
-              "end": "2026-09-06"
+              "start": "2026-06-10",
+              "end": "2026-09-07"
             }
           },
           "carriedIn": {
@@ -824,7 +824,7 @@
             "value": 1533
           },
           "to": {
-            "date": "2026-12-05",
+            "date": "2026-12-06",
             "value": 5185
           },
           "years": 0.51,
@@ -840,19 +840,19 @@
         },
         "first": "2025-11-07",
         "firstActive": "2025-11-07",
-        "anchor": "2026-12-05",
+        "anchor": "2026-12-06",
         "wow": {
-          "current": 8,
+          "current": 6,
           "previous": 6,
-          "growthPct": 33.33,
+          "growthPct": 0,
           "window": {
             "current": {
-              "start": "2026-11-29",
-              "end": "2026-12-05"
+              "start": "2026-11-30",
+              "end": "2026-12-06"
             },
             "previous": {
-              "start": "2026-11-22",
-              "end": "2026-11-28"
+              "start": "2026-11-23",
+              "end": "2026-11-29"
             }
           },
           "carriedIn": {
@@ -861,17 +861,17 @@
           }
         },
         "mom": {
-          "current": 29,
-          "previous": 49,
-          "growthPct": -40.82,
+          "current": 28,
+          "previous": 33,
+          "growthPct": -15.15,
           "window": {
             "current": {
-              "start": "2026-11-06",
-              "end": "2026-12-05"
+              "start": "2026-11-07",
+              "end": "2026-12-06"
             },
             "previous": {
-              "start": "2026-10-07",
-              "end": "2026-11-05"
+              "start": "2026-10-08",
+              "end": "2026-11-06"
             }
           },
           "carriedIn": {
@@ -880,17 +880,17 @@
           }
         },
         "qoq": {
-          "current": 135,
-          "previous": 117,
-          "growthPct": 15.38,
+          "current": 133,
+          "previous": 119,
+          "growthPct": 11.76,
           "window": {
             "current": {
-              "start": "2026-09-07",
-              "end": "2026-12-05"
+              "start": "2026-09-08",
+              "end": "2026-12-06"
             },
             "previous": {
-              "start": "2026-06-09",
-              "end": "2026-09-06"
+              "start": "2026-06-10",
+              "end": "2026-09-07"
             }
           },
           "carriedIn": {
@@ -899,9 +899,9 @@
           }
         },
         "acceleration": {
-          "currentWowPct": 33.33,
-          "priorWowPct": 0,
-          "deltaPoints": 33.33,
+          "currentWowPct": 0,
+          "priorWowPct": -25,
+          "deltaPoints": 25,
           "direction": "rising"
         },
         "cagr": {
@@ -912,7 +912,7 @@
             "value": 2
           },
           "to": {
-            "date": "2026-12-05",
+            "date": "2026-12-06",
             "value": 473
           },
           "years": 1.08
@@ -922,7 +922,7 @@
   },
   "reach": {
     "githubReferrers": {
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "windowDays": 14,
       "referrersPerRepo": 10,
       "repos": 26,
@@ -931,10 +931,10 @@
       "channels": [
         {
           "channel": "github",
-          "views": 193,
+          "views": 192,
           "uniques": 69,
           "referrers": 1,
-          "sharePct": 47.65
+          "sharePct": 47.41
         },
         {
           "channel": "search",
@@ -952,10 +952,10 @@
         },
         {
           "channel": "other",
-          "views": 8,
+          "views": 9,
           "uniques": 7,
           "referrers": 3,
-          "sharePct": 1.98
+          "sharePct": 2.22
         },
         {
           "channel": "ai-assistant",
@@ -976,26 +976,26 @@
         {
           "referrer": "github.com",
           "channel": "github",
-          "views": 193,
+          "views": 192,
           "uniques": 69,
           "repos": 22,
-          "sharePct": 47.65
+          "sharePct": 47.41
         },
         {
           "referrer": "Google",
           "channel": "search",
-          "views": 171,
-          "uniques": 141,
+          "views": 170,
+          "uniques": 140,
           "repos": 17,
-          "sharePct": 42.22
+          "sharePct": 41.98
         },
         {
           "referrer": "Bing",
           "channel": "search",
-          "views": 7,
-          "uniques": 5,
+          "views": 8,
+          "uniques": 6,
           "repos": 4,
-          "sharePct": 1.73
+          "sharePct": 1.98
         },
         {
           "referrer": "linkedin.com",
@@ -1016,10 +1016,10 @@
         {
           "referrer": "oasb.ai",
           "channel": "other",
-          "views": 4,
+          "views": 5,
           "uniques": 3,
           "repos": 1,
-          "sharePct": 0.99
+          "sharePct": 1.23
         },
         {
           "referrer": "perplexity.ai",
@@ -1098,7 +1098,7 @@
     "pypiPlatforms": {
       "source": "pypistats.org per-package breakdowns, mirrors excluded",
       "pythonVersions": {
-        "asOf": "2026-12-05",
+        "asOf": "2026-12-06",
         "packages": 7,
         "downloads": 1350,
         "unattributed": null,
@@ -1155,11 +1155,11 @@
         ]
       },
       "operatingSystems": {
-        "asOf": "2026-12-05",
+        "asOf": "2026-12-06",
         "packages": 7,
         "downloads": 1350,
-        "unattributed": 3420,
-        "attributedPct": 28.3,
+        "unattributed": 3413,
+        "attributedPct": 28.34,
         "items": [
           {
             "os": "Linux",
@@ -1187,7 +1187,7 @@
     "contributors": {
       "source": "github_contributors (GitHub contributor statistics, default-branch commits)",
       "firstSnapshot": "2026-03-03",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "total": 15,
       "botsExcluded": 5,
       "months": [
@@ -1276,7 +1276,7 @@
     "stars": {
       "source": "stargazers.total_stars, canonical repository rows",
       "firstSnapshot": "2025-11-07",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "months": [
         {
           "month": "2025-11",
@@ -1395,7 +1395,7 @@
     "forks": {
       "source": "forks.total_forks, canonical repository rows",
       "firstSnapshot": "2025-11-07",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "months": [
         {
           "month": "2025-11",
@@ -1514,7 +1514,7 @@
     "releases": {
       "source": "github_releases (the newest 30 releases per repository, read daily)",
       "firstSnapshot": "2026-03-02",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "total": 315,
       "repos": 17,
       "perQuarter": {
@@ -1524,8 +1524,8 @@
       },
       "recent": {
         "days": 90,
-        "from": "2026-09-07",
-        "to": "2026-12-05",
+        "from": "2026-09-08",
+        "to": "2026-12-06",
         "releases": 5,
         "repos": 3,
         "complete": true
