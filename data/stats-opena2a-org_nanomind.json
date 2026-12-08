@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-07T06:05:41.907Z",
+  "lastUpdated": "2026-12-08T06:05:05.077Z",
   "repository": "opena2a-org/nanomind",
   "stats": {
     "allTime": {
       "views": 1236,
-      "clones": 3969
+      "clones": 3970
     },
     "recent14Days": {
-      "views": 20,
-      "viewsUnique": 15,
-      "clones": 97,
-      "clonesUnique": 43
+      "views": 14,
+      "viewsUnique": 11,
+      "clones": 72,
+      "clonesUnique": 37
     },
     "stars": 5,
     "forks": 0
