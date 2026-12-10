@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-09T06:05:32.056Z",
+  "lastUpdated": "2026-12-10T06:05:28.272Z",
   "extensionId": "ojphpdmabflmcjhglfogmkdgchkncikf",
   "name": "AI Browser Guard",
   "version": "0.7.0",
   "stats": {
-    "users": 29,
+    "users": 28,
     "rating": 5,
     "ratingCount": 1,
     "note": "users = Google rounded weekly-active-user count, not cumulative installs"
