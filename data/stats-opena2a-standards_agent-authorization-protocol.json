@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-11T06:05:54.654Z",
+  "lastUpdated": "2026-12-12T06:05:20.048Z",
   "repository": "opena2a-standards/agent-authorization-protocol",
   "stats": {
     "allTime": {
       "views": 839,
-      "clones": 4423
+      "clones": 4425
     },
     "recent14Days": {
-      "views": 22,
+      "views": 21,
       "viewsUnique": 9,
-      "clones": 145,
-      "clonesUnique": 19
+      "clones": 130,
+      "clonesUnique": 16
     },
     "stars": 1,
     "forks": 0
