@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-12T06:05:20.045Z",
+  "lastUpdated": "2026-12-13T06:05:12.496Z",
   "repository": "opena2a-org/mcp-security-checklist",
   "stats": {
     "allTime": {
       "views": 454,
-      "clones": 951
+      "clones": 953
     },
     "recent14Days": {
-      "views": 2,
-      "viewsUnique": 2,
-      "clones": 48,
-      "clonesUnique": 26
+      "views": 1,
+      "viewsUnique": 1,
+      "clones": 46,
+      "clonesUnique": 24
     },
     "stars": 2,
     "forks": 3
