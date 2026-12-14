@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-13T06:05:12.500Z",
+  "lastUpdated": "2026-12-14T06:06:09.046Z",
   "repository": "opena2a-standards/awesome-agent-souls",
   "stats": {
     "allTime": {
-      "views": 3538,
-      "clones": 1239
+      "views": 3672,
+      "clones": 1243
     },
     "recent14Days": {
-      "views": 250,
-      "viewsUnique": 63,
-      "clones": 86,
-      "clonesUnique": 33
+      "views": 341,
+      "viewsUnique": 67,
+      "clones": 85,
+      "clonesUnique": 32
     },
-    "stars": 21,
+    "stars": 22,
     "forks": 4
   }
 }
