@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T06:05:45.369Z",
+  "lastUpdated": "2026-12-16T06:04:47.384Z",
   "repository": "ecolibria/crypto-census-data",
   "stats": {
     "allTime": {
@@ -9,8 +9,8 @@
     "recent14Days": {
       "views": 3,
       "viewsUnique": 3,
-      "clones": 48,
-      "clonesUnique": 18
+      "clones": 16,
+      "clonesUnique": 15
     },
     "stars": 2,
     "forks": 0
