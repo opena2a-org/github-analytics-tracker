@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-16T06:04:47.386Z",
+  "lastUpdated": "2026-12-17T06:04:42.392Z",
   "repository": "opena2a-org/trust-badge-action",
   "stats": {
     "allTime": {
       "views": 207,
-      "clones": 1093
+      "clones": 1094
     },
     "recent14Days": {
-      "views": 3,
-      "viewsUnique": 3,
-      "clones": 21,
-      "clonesUnique": 12
+      "views": 2,
+      "viewsUnique": 2,
+      "clones": 20,
+      "clonesUnique": 10
     },
     "stars": 2,
     "forks": 0
