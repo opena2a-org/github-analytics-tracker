@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-17T06:04:42.389Z",
+  "lastUpdated": "2026-12-18T06:04:50.710Z",
   "repository": "opena2a-org/homebrew-tap",
   "stats": {
     "allTime": {
-      "views": 417,
-      "clones": 2373
+      "views": 418,
+      "clones": 2375
     },
     "recent14Days": {
-      "views": 4,
-      "viewsUnique": 4,
-      "clones": 20,
-      "clonesUnique": 13
+      "views": 5,
+      "viewsUnique": 5,
+      "clones": 21,
+      "clonesUnique": 14
     },
     "stars": 1,
     "forks": 1
