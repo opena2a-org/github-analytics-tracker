@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-18T06:04:50.705Z",
+  "lastUpdated": "2026-12-19T06:04:58.135Z",
   "repository": "opena2a-org/agent-delegation-demo",
   "stats": {
     "allTime": {
       "views": 5,
-      "clones": 2671
+      "clones": 2799
     },
     "recent14Days": {
       "views": 0,
       "viewsUnique": 0,
-      "clones": 499,
-      "clonesUnique": 12
+      "clones": 573,
+      "clonesUnique": 10
     },
     "stars": 0,
     "forks": 0

@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-18T06:04:50.708Z",
+  "lastUpdated": "2026-12-19T06:04:58.136Z",
   "repository": "opena2a-standards/atx-conformance",
   "stats": {
     "allTime": {
       "views": 1244,
-      "clones": 12223
+      "clones": 12226
     },
     "recent14Days": {
-      "views": 22,
-      "viewsUnique": 13,
-      "clones": 487,
-      "clonesUnique": 302
+      "views": 19,
+      "viewsUnique": 10,
+      "clones": 387,
+      "clonesUnique": 254
     },
     "stars": 1,
     "forks": 1
