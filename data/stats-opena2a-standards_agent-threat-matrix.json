@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-19T06:04:58.136Z",
+  "lastUpdated": "2026-12-20T06:04:59.461Z",
   "repository": "opena2a-standards/agent-threat-matrix",
   "stats": {
     "allTime": {
       "views": 1038,
-      "clones": 3341
+      "clones": 3343
     },
     "recent14Days": {
       "views": 10,
       "viewsUnique": 6,
-      "clones": 159,
-      "clonesUnique": 41
+      "clones": 158,
+      "clonesUnique": 40
     },
     "stars": 5,
     "forks": 1

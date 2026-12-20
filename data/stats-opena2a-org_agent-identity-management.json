@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-19T06:04:58.135Z",
+  "lastUpdated": "2026-12-20T06:04:59.460Z",
   "repository": "opena2a-org/agent-identity-management",
   "stats": {
     "allTime": {
-      "views": 12689,
-      "clones": 94247
+      "views": 12712,
+      "clones": 96149
     },
     "recent14Days": {
-      "views": 318,
-      "viewsUnique": 139,
-      "clones": 16432,
-      "clonesUnique": 1307
+      "views": 337,
+      "viewsUnique": 147,
+      "clones": 17472,
+      "clonesUnique": 1372
     },
     "stars": 73,
     "forks": 25
