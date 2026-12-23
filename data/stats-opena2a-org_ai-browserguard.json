@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-22T06:05:16.666Z",
+  "lastUpdated": "2026-12-23T06:04:33.913Z",
   "repository": "opena2a-org/ai-browserguard",
   "stats": {
     "allTime": {
-      "views": 2163,
-      "clones": 4983
+      "views": 2167,
+      "clones": 4993
     },
     "recent14Days": {
-      "views": 23,
-      "viewsUnique": 16,
-      "clones": 203,
-      "clonesUnique": 51
+      "views": 22,
+      "viewsUnique": 15,
+      "clones": 202,
+      "clonesUnique": 52
     },
     "stars": 6,
     "forks": 2
