@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-25T06:04:57.073Z",
+  "lastUpdated": "2026-12-26T06:04:47.500Z",
   "repository": "opena2a-standards/aip-conformance",
   "stats": {
     "allTime": {
-      "views": 197,
-      "clones": 3230
+      "views": 200,
+      "clones": 3929
     },
     "recent14Days": {
-      "views": 4,
-      "viewsUnique": 4,
-      "clones": 82,
-      "clonesUnique": 45
+      "views": 7,
+      "viewsUnique": 7,
+      "clones": 759,
+      "clonesUnique": 183
     },
     "stars": 1,
     "forks": 0

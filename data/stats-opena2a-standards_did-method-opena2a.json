@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-25T06:04:57.074Z",
+  "lastUpdated": "2026-12-26T06:04:47.501Z",
   "repository": "opena2a-standards/did-method-opena2a",
   "stats": {
     "allTime": {
-      "views": 452,
-      "clones": 2650
+      "views": 453,
+      "clones": 2820
     },
     "recent14Days": {
       "views": 2,
       "viewsUnique": 2,
-      "clones": 27,
-      "clonesUnique": 13
+      "clones": 190,
+      "clonesUnique": 20
     },
     "stars": 1,
     "forks": 0

@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-25T06:04:57.062Z",
+  "lastUpdated": "2026-12-26T06:04:47.488Z",
   "repository": "ecolibria/finops-agent-setup",
   "stats": {
     "allTime": {
       "views": 22,
-      "clones": 76
+      "clones": 77
     },
     "recent14Days": {
       "views": 0,
       "viewsUnique": 0,
-      "clones": 5,
-      "clonesUnique": 5
+      "clones": 6,
+      "clonesUnique": 6
     },
     "stars": 0,
     "forks": 0

@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-25T06:04:57.070Z",
+  "lastUpdated": "2026-12-26T06:04:47.496Z",
   "repository": "opena2a-standards/opena2a-parity",
   "stats": {
     "allTime": {
-      "views": 707,
-      "clones": 5617
+      "views": 708,
+      "clones": 6086
     },
     "recent14Days": {
       "views": 8,
-      "viewsUnique": 5,
-      "clones": 87,
-      "clonesUnique": 25
+      "viewsUnique": 4,
+      "clones": 516,
+      "clonesUnique": 61
     },
     "stars": 0,
     "forks": 0
