@@ -1,20 +1,20 @@
 # GitHub Analytics - Detailed Daily Report
 
-> **Last Updated:** Dec 26, 2026
-> **Tracking Period:** May 23, 2026 - Dec 24, 2026
+> **Last Updated:** Dec 27, 2026
+> **Tracking Period:** May 23, 2026 - Dec 25, 2026
 
 ---
 
 ## opena2a-org/agent-identity-management
 
-**Summary** (407 days tracked)
+**Summary** (409 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 12,871 | 376 |
+| Views | 12,930 | 381 |
 | Unique Visitors | -- | 145 |
-| Clones | 105,704 | 21,278 |
-| Unique Cloners | -- | 1,742 |
+| Clones | 108,763 | 21,123 |
+| Unique Cloners | -- | 1,643 |
 | Stars | 73 | -- |
 | Forks | 25 | -- |
 
@@ -22,17 +22,19 @@
 
 | Source | Views | Unique Visitors |
 |--------|-------|----------------|
-| github.com | 53 | 16 |
-| Google | 40 | 29 |
-| search.brave.com | 2 | 2 |
+| github.com | 67 | 15 |
+| Google | 39 | 28 |
 | teams.public.onecdn.static.microsoft | 2 | 2 |
 | chatgpt.com | 1 | 1 |
 | linkedin.com | 1 | 1 |
+| search.brave.com | 1 | 1 |
 
 **Daily Breakdown** (last 30 days)
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 26, 2026 | 27 | 6 | 1881 | 154 |
+| Dec 25, 2026 | 32 | 17 | 1178 | 201 |
 | Dec 24, 2026 | 31 | 14 | 2309 | 272 |
 | Dec 23, 2026 | 28 | 13 | 1813 | 184 |
 | Dec 22, 2026 | 27 | 16 | 2262 | 208 |
@@ -61,10 +63,8 @@
 | Nov 29, 2026 | 6 | 5 | 174 | 89 |
 | Nov 28, 2026 | 8 | 6 | 149 | 80 |
 | Nov 27, 2026 | 21 | 13 | 451 | 99 |
-| Nov 26, 2026 | 35 | 14 | 2486 | 181 |
-| Nov 25, 2026 | 21 | 8 | 1745 | 262 |
 
-*Showing last 30 days. Full history available in the database (409 days total).*
+*Showing last 30 days. Full history available in the database (411 days total).*
 
 **Top Contributors**
 
@@ -93,7 +93,7 @@
 
 
 **Insights**
-- Average: ~25 views/day, ~1193 clones/day (last 30 days)
+- Average: ~25 views/day, ~1154 clones/day (last 30 days)
 - Peak traffic: Nov 30, 2026 with 58 views
 
 ---
@@ -179,14 +179,14 @@
 
 ## opena2a-org/hackmyagent
 
-**Summary** (320 days tracked)
+**Summary** (321 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 9,281 | 203 |
-| Unique Visitors | -- | 109 |
-| Clones | 145,558 | 2,936 |
-| Unique Cloners | -- | 481 |
+| Views | 9,329 | 242 |
+| Unique Visitors | -- | 122 |
+| Clones | 146,618 | 3,962 |
+| Unique Cloners | -- | 593 |
 | Stars | 100 | -- |
 | Forks | 17 | -- |
 
@@ -194,10 +194,10 @@
 
 | Source | Views | Unique Visitors |
 |--------|-------|----------------|
-| github.com | 64 | 27 |
-| Google | 10 | 8 |
-| oasb.ai | 3 | 3 |
-| teams.public.onecdn.static.microsoft | 2 | 1 |
+| github.com | 83 | 30 |
+| Google | 10 | 7 |
+| teams.public.onecdn.static.microsoft | 3 | 1 |
+| oasb.ai | 2 | 2 |
 | Bing | 1 | 1 |
 | chatgpt.com | 1 | 1 |
 | linkedin.com | 1 | 1 |
@@ -208,6 +208,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 48 | 26 | 1060 | 158 |
 | Dec 24, 2026 | 26 | 12 | 1279 | 170 |
 | Dec 23, 2026 | 26 | 12 | 764 | 90 |
 | Dec 22, 2026 | 12 | 10 | 95 | 21 |
@@ -237,9 +238,8 @@
 | Nov 28, 2026 | 7 | 7 | 447 | 124 |
 | Nov 27, 2026 | 27 | 13 | 2508 | 164 |
 | Nov 26, 2026 | 26 | 6 | 1992 | 165 |
-| Nov 25, 2026 | 15 | 10 | 1989 | 64 |
 
-*Showing last 30 days. Full history available in the database (320 days total).*
+*Showing last 30 days. Full history available in the database (321 days total).*
 
 **Top Contributors**
 
@@ -255,35 +255,37 @@
 
 
 **Insights**
-- Average: ~15 views/day, ~607 clones/day (last 30 days)
-- Peak traffic: Dec 3, 2026 with 40 views
+- Average: ~16 views/day, ~576 clones/day (last 30 days)
+- Peak traffic: Dec 25, 2026 with 48 views
 
 ---
 
 ## opena2a-org/opena2a
 
-**Summary** (315 days tracked)
+**Summary** (317 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 6,016 | 100 |
+| Views | 6,032 | 104 |
 | Unique Visitors | -- | 71 |
-| Clones | 69,012 | 4,022 |
-| Unique Cloners | -- | 378 |
-| Stars | 26 | -- |
+| Clones | 71,423 | 6,026 |
+| Unique Cloners | -- | 446 |
+| Stars | 27 | -- |
 | Forks | 9 | -- |
 
 **Top Referrers** (last 14 days)
 
 | Source | Views | Unique Visitors |
 |--------|-------|----------------|
-| github.com | 7 | 5 |
-| Google | 4 | 4 |
+| github.com | 9 | 6 |
+| Google | 5 | 5 |
 
 **Daily Breakdown** (last 30 days)
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 26, 2026 | 7 | 5 | 1295 | 138 |
+| Dec 25, 2026 | 9 | 6 | 1116 | 117 |
 | Dec 24, 2026 | 11 | 5 | 2591 | 129 |
 | Dec 23, 2026 | 4 | 4 | 757 | 39 |
 | Dec 22, 2026 | 7 | 7 | 25 | 8 |
@@ -312,10 +314,8 @@
 | Nov 29, 2026 | 1 | 1 | 1145 | 247 |
 | Nov 28, 2026 | 1 | 1 | 2170 | 461 |
 | Nov 27, 2026 | 8 | 7 | 5096 | 589 |
-| Nov 26, 2026 | 20 | 5 | 9512 | 583 |
-| Nov 25, 2026 | 8 | 6 | 7416 | 338 |
 
-*Showing last 30 days. Full history available in the database (315 days total).*
+*Showing last 30 days. Full history available in the database (317 days total).*
 
 **Top Contributors**
 
@@ -329,21 +329,21 @@
 
 
 **Insights**
-- Average: ~10 views/day, ~1088 clones/day (last 30 days)
+- Average: ~10 views/day, ~604 clones/day (last 30 days)
 - Peak traffic: Dec 2, 2026 with 30 views
 
 ---
 
 ## opena2a-org/secretless-ai
 
-**Summary** (322 days tracked)
+**Summary** (323 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 5,219 | 84 |
-| Unique Visitors | -- | 44 |
-| Clones | 15,569 | 1,360 |
-| Unique Cloners | -- | 383 |
+| Views | 5,229 | 86 |
+| Unique Visitors | -- | 46 |
+| Clones | 15,853 | 1,566 |
+| Unique Cloners | -- | 389 |
 | Stars | 28 | -- |
 | Forks | 5 | -- |
 
@@ -351,13 +351,14 @@
 
 | Source | Views | Unique Visitors |
 |--------|-------|----------------|
-| github.com | 12 | 5 |
+| github.com | 14 | 5 |
 | Google | 2 | 2 |
 
 **Daily Breakdown** (last 30 days)
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 26, 2026 | 10 | 4 | 284 | 49 |
 | Dec 25, 2026 | 5 | 3 | 260 | 85 |
 | Dec 24, 2026 | 9 | 3 | 393 | 90 |
 | Dec 23, 2026 | 4 | 4 | 174 | 45 |
@@ -387,9 +388,8 @@
 | Nov 29, 2026 | 3 | 3 | 9 | 7 |
 | Nov 28, 2026 | 1 | 1 | 4 | 4 |
 | Nov 27, 2026 | 3 | 2 | 187 | 6 |
-| Nov 26, 2026 | 17 | 3 | 61 | 27 |
 
-*Showing last 30 days. Full history available in the database (322 days total).*
+*Showing last 30 days. Full history available in the database (323 days total).*
 
 **Top Contributors**
 
@@ -401,31 +401,31 @@
 
 
 **Insights**
-- Average: ~6 views/day, ~95 clones/day (last 30 days)
-- Peak traffic: Nov 26, 2026 with 17 views
+- Average: ~6 views/day, ~102 clones/day (last 30 days)
+- Peak traffic: Nov 30, 2026 with 14 views
 
 ---
 
 ## opena2a-standards/awesome-agent-souls
 
-**Summary** (216 days tracked)
+**Summary** (218 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 4,053 | 519 |
-| Unique Visitors | -- | 100 |
-| Clones | 1,295 | 57 |
-| Unique Cloners | -- | 51 |
-| Stars | 22 | -- |
+| Views | 4,075 | 452 |
+| Unique Visitors | -- | 101 |
+| Clones | 1,312 | 70 |
+| Unique Cloners | -- | 64 |
+| Stars | 23 | -- |
 | Forks | 4 | -- |
 
 **Top Referrers** (last 14 days)
 
 | Source | Views | Unique Visitors |
 |--------|-------|----------------|
-| DuckDuckGo | 4 | 2 |
+| github.com | 4 | 4 |
+| DuckDuckGo | 4 | 3 |
 | Bing | 3 | 3 |
-| github.com | 3 | 3 |
 | Google | 2 | 2 |
 | chatgpt.com | 2 | 2 |
 | search.brave.com | 2 | 1 |
@@ -435,6 +435,8 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 26, 2026 | 15 | 4 | 11 | 11 |
+| Dec 25, 2026 | 7 | 5 | 6 | 6 |
 | Dec 24, 2026 | 35 | 3 | 10 | 9 |
 | Dec 23, 2026 | 43 | 6 | 22 | 18 |
 | Dec 22, 2026 | 33 | 9 | 4 | 4 |
@@ -463,10 +465,8 @@
 | Nov 29, 2026 | 9 | 7 | 2 | 2 |
 | Nov 28, 2026 | 34 | 9 | 3 | 3 |
 | Nov 27, 2026 | 8 | 2 | 3 | 2 |
-| Nov 26, 2026 | 18 | 7 | 15 | 11 |
-| Nov 25, 2026 | 7 | 1 | 6 | 6 |
 
-*Showing last 30 days. Full history available in the database (216 days total).*
+*Showing last 30 days. Full history available in the database (218 days total).*
 
 **Top Contributors**
 
@@ -478,21 +478,21 @@
 
 
 **Insights**
-- Average: ~27 views/day, ~6 clones/day (last 30 days)
+- Average: ~27 views/day, ~5 clones/day (last 30 days)
 - Peak traffic: Dec 12, 2026 with 85 views
 
 ---
 
 ## opena2a-org/ai-browserguard
 
-**Summary** (324 days tracked)
+**Summary** (326 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 2,179 | 32 |
-| Unique Visitors | -- | 17 |
-| Clones | 5,023 | 78 |
-| Unique Cloners | -- | 46 |
+| Views | 2,186 | 36 |
+| Unique Visitors | -- | 19 |
+| Clones | 5,046 | 93 |
+| Unique Cloners | -- | 56 |
 | Stars | 6 | -- |
 | Forks | 2 | -- |
 
@@ -500,13 +500,15 @@
 
 | Source | Views | Unique Visitors |
 |--------|-------|----------------|
-| github.com | 11 | 5 |
+| github.com | 15 | 5 |
 | Google | 2 | 2 |
 
 **Daily Breakdown** (last 30 days)
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 26, 2026 | 2 | 2 | 18 | 11 |
+| Dec 25, 2026 | 5 | 2 | 5 | 5 |
 | Dec 24, 2026 | 7 | 5 | 21 | 10 |
 | Dec 23, 2026 | 5 | 1 | 9 | 5 |
 | Dec 22, 2026 | 3 | 3 | 1 | 1 |
@@ -535,10 +537,8 @@
 | Nov 29, 2026 | 3 | 1 | 25 | 9 |
 | Nov 28, 2026 | 1 | 1 | 50 | 32 |
 | Nov 27, 2026 | 3 | 1 | 193 | 18 |
-| Nov 26, 2026 | 9 | 3 | 4 | 4 |
-| Nov 25, 2026 | 1 | 1 | 17 | 14 |
 
-*Showing last 30 days. Full history available in the database (324 days total).*
+*Showing last 30 days. Full history available in the database (326 days total).*
 
 **Top Contributors**
 
@@ -562,14 +562,14 @@
 
 ## opena2a-org/oasb
 
-**Summary** (347 days tracked)
+**Summary** (348 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 2,016 | 45 |
-| Unique Visitors | -- | 15 |
-| Clones | 9,395 | 671 |
-| Unique Cloners | -- | 197 |
+| Views | 2,036 | 65 |
+| Unique Visitors | -- | 22 |
+| Clones | 9,528 | 684 |
+| Unique Cloners | -- | 188 |
 | Stars | 11 | -- |
 | Forks | 4 | -- |
 
@@ -577,7 +577,7 @@
 
 | Source | Views | Unique Visitors |
 |--------|-------|----------------|
-| github.com | 6 | 2 |
+| github.com | 11 | 3 |
 | Bing | 1 | 1 |
 | Google | 1 | 1 |
 
@@ -585,6 +585,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 20 | 8 | 133 | 28 |
 | Dec 24, 2026 | 10 | 4 | 179 | 43 |
 | Dec 23, 2026 | 11 | 3 | 141 | 37 |
 | Dec 22, 2026 | 5 | 2 | 18 | 9 |
@@ -614,9 +615,8 @@
 | Nov 28, 2026 | 0 | 0 | 4 | 4 |
 | Nov 27, 2026 | 0 | 0 | 14 | 8 |
 | Nov 26, 2026 | 26 | 1 | 36 | 17 |
-| Nov 25, 2026 | 0 | 0 | 74 | 36 |
 
-*Showing last 30 days. Full history available in the database (347 days total).*
+*Showing last 30 days. Full history available in the database (348 days total).*
 
 **Top Contributors**
 
@@ -627,7 +627,7 @@
 
 
 **Insights**
-- Average: ~4 views/day, ~49 clones/day (last 30 days)
+- Average: ~5 views/day, ~51 clones/day (last 30 days)
 - Peak traffic: Nov 30, 2026 with 29 views
 
 ---
@@ -719,14 +719,14 @@
 
 ## opena2a-org/ai-trust
 
-**Summary** (312 days tracked)
+**Summary** (313 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
 | Views | 1,265 | 14 |
 | Unique Visitors | -- | 12 |
-| Clones | 10,826 | 587 |
-| Unique Cloners | -- | 62 |
+| Clones | 10,986 | 738 |
+| Unique Cloners | -- | 74 |
 | Stars | 4 | -- |
 | Forks | 2 | -- |
 
@@ -741,6 +741,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 0 | 0 | 160 | 17 |
 | Dec 24, 2026 | 2 | 2 | 281 | 13 |
 | Dec 23, 2026 | 0 | 0 | 209 | 13 |
 | Dec 22, 2026 | 2 | 2 | 8 | 4 |
@@ -770,9 +771,8 @@
 | Nov 28, 2026 | 0 | 0 | 5 | 4 |
 | Nov 27, 2026 | 0 | 0 | 174 | 5 |
 | Nov 26, 2026 | 9 | 5 | 542 | 6 |
-| Nov 25, 2026 | 2 | 2 | 493 | 12 |
 
-*Showing last 30 days. Full history available in the database (312 days total).*
+*Showing last 30 days. Full history available in the database (313 days total).*
 
 **Top Contributors**
 
@@ -783,98 +783,20 @@
 
 
 **Insights**
-- Average: ~1 views/day, ~81 clones/day (last 30 days)
-
----
-
-## opena2a-standards/atx-conformance
-
-**Summary** (230 days tracked)
-
-| Metric | All-Time Total | Last 14 Days (API) |
-|--------|---------------|-------------------|
-| Views | 1,251 | 13 |
-| Unique Visitors | -- | 12 |
-| Clones | 12,834 | 678 |
-| Unique Cloners | -- | 368 |
-| Stars | 1 | -- |
-| Forks | 1 | -- |
-
-**Top Referrers** (last 14 days)
-
-| Source | Views | Unique Visitors |
-|--------|-------|----------------|
-| github.com | 1 | 1 |
-
-**Daily Breakdown** (last 30 days)
-
-| Date | Views | Unique Visitors | Clones | Unique Cloners |
-|------|-------|-----------------|--------|----------------|
-| Dec 25, 2026 | 3 | 3 | 141 | 103 |
-| Dec 24, 2026 | 1 | 1 | 266 | 161 |
-| Dec 23, 2026 | 1 | 1 | 158 | 55 |
-| Dec 22, 2026 | 1 | 1 | 11 | 10 |
-| Dec 21, 2026 | 1 | 1 | 12 | 10 |
-| Dec 20, 2026 | 0 | 0 | 7 | 6 |
-| Dec 19, 2026 | 0 | 0 | 4 | 3 |
-| Dec 18, 2026 | 0 | 0 | 9 | 4 |
-| Dec 17, 2026 | 0 | 0 | 3 | 2 |
-| Dec 16, 2026 | 1 | 1 | 6 | 4 |
-| Dec 15, 2026 | 0 | 0 | 4 | 3 |
-| Dec 14, 2026 | 4 | 3 | 10 | 8 |
-| Dec 13, 2026 | 1 | 1 | 26 | 15 |
-| Dec 12, 2026 | 0 | 0 | 21 | 18 |
-| Dec 11, 2026 | 0 | 0 | 55 | 47 |
-| Dec 10, 2026 | 0 | 0 | 50 | 28 |
-| Dec 9, 2026 | 1 | 1 | 63 | 56 |
-| Dec 8, 2026 | 2 | 2 | 29 | 20 |
-| Dec 7, 2026 | 0 | 0 | 41 | 13 |
-| Dec 6, 2026 | 8 | 3 | 38 | 26 |
-| Dec 5, 2026 | 1 | 1 | 15 | 15 |
-| Dec 4, 2026 | 1 | 1 | 26 | 24 |
-| Dec 3, 2026 | 3 | 3 | 103 | 51 |
-| Dec 2, 2026 | 0 | 0 | 83 | 41 |
-| Dec 1, 2026 | 1 | 1 | 12 | 10 |
-| Nov 30, 2026 | 35 | 1 | 25 | 20 |
-| Nov 29, 2026 | 0 | 0 | 46 | 14 |
-| Nov 28, 2026 | 10 | 10 | 22 | 16 |
-| Nov 27, 2026 | 1 | 1 | 153 | 145 |
-| Nov 26, 2026 | 38 | 4 | 785 | 522 |
-
-*Showing last 30 days. Full history available in the database (230 days total).*
-
-**Top Contributors**
-
-| Contributor | Commits |
-|-------------|--------|
-| thebenignhacker | 198 |
-| lication[bot] | 11 |
-| benignhacker-fleet[bot] | 5 |
-| rahul05ranjan | 1 |
-
-**Release Downloads** (59 total)
-
-| Release | Downloads |
-|---------|----------|
-| kit-2026-11-14 | 59 |
-
-
-**Insights**
-- Average: ~4 views/day, ~74 clones/day (last 30 days)
-- Peak traffic: Nov 26, 2026 with 38 views
+- Average: ~1 views/day, ~70 clones/day (last 30 days)
 
 ---
 
 ## opena2a-org/nanomind
 
-**Summary** (288 days tracked)
+**Summary** (289 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 1,248 | 11 |
-| Unique Visitors | -- | 7 |
-| Clones | 4,083 | 100 |
-| Unique Cloners | -- | 58 |
+| Views | 1,255 | 17 |
+| Unique Visitors | -- | 8 |
+| Clones | 4,163 | 176 |
+| Unique Cloners | -- | 84 |
 | Stars | 5 | -- |
 | Forks | 0 | -- |
 
@@ -882,14 +804,15 @@
 
 | Source | Views | Unique Visitors |
 |--------|-------|----------------|
+| github.com | 4 | 2 |
 | Google | 3 | 3 |
-| github.com | 2 | 1 |
 | DuckDuckGo | 1 | 1 |
 
 **Daily Breakdown** (last 30 days)
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 7 | 2 | 80 | 30 |
 | Dec 24, 2026 | 3 | 1 | 19 | 16 |
 | Dec 23, 2026 | 1 | 1 | 10 | 6 |
 | Dec 22, 2026 | 0 | 0 | 11 | 5 |
@@ -919,16 +842,16 @@
 | Nov 28, 2026 | 2 | 2 | 2 | 2 |
 | Nov 27, 2026 | 2 | 2 | 7 | 4 |
 | Nov 26, 2026 | 2 | 1 | 9 | 3 |
-| Nov 25, 2026 | 0 | 0 | 23 | 9 |
 
-*Showing last 30 days. Full history available in the database (288 days total).*
+*Showing last 30 days. Full history available in the database (289 days total).*
 
 **Top Contributors**
 
 | Contributor | Commits |
 |-------------|--------|
-| thebenignhacker | 242 |
+| thebenignhacker | 247 |
 | benignhacker-fleet[bot] | 7 |
+| lication[bot] | 1 |
 
 **Release Downloads** (41 total)
 
@@ -939,20 +862,98 @@
 
 
 **Insights**
-- Average: ~1 views/day, ~6 clones/day (last 30 days)
+- Average: ~1 views/day, ~8 clones/day (last 30 days)
+
+---
+
+## opena2a-standards/atx-conformance
+
+**Summary** (231 days tracked)
+
+| Metric | All-Time Total | Last 14 Days (API) |
+|--------|---------------|-------------------|
+| Views | 1,252 | 14 |
+| Unique Visitors | -- | 13 |
+| Clones | 12,975 | 798 |
+| Unique Cloners | -- | 473 |
+| Stars | 1 | -- |
+| Forks | 1 | -- |
+
+**Top Referrers** (last 14 days)
+
+| Source | Views | Unique Visitors |
+|--------|-------|----------------|
+| github.com | 1 | 1 |
+
+**Daily Breakdown** (last 30 days)
+
+| Date | Views | Unique Visitors | Clones | Unique Cloners |
+|------|-------|-----------------|--------|----------------|
+| Dec 26, 2026 | 1 | 1 | 141 | 127 |
+| Dec 25, 2026 | 3 | 3 | 141 | 103 |
+| Dec 24, 2026 | 1 | 1 | 266 | 161 |
+| Dec 23, 2026 | 1 | 1 | 158 | 55 |
+| Dec 22, 2026 | 1 | 1 | 11 | 10 |
+| Dec 21, 2026 | 1 | 1 | 12 | 10 |
+| Dec 20, 2026 | 0 | 0 | 7 | 6 |
+| Dec 19, 2026 | 0 | 0 | 4 | 3 |
+| Dec 18, 2026 | 0 | 0 | 9 | 4 |
+| Dec 17, 2026 | 0 | 0 | 3 | 2 |
+| Dec 16, 2026 | 1 | 1 | 6 | 4 |
+| Dec 15, 2026 | 0 | 0 | 4 | 3 |
+| Dec 14, 2026 | 4 | 3 | 10 | 8 |
+| Dec 13, 2026 | 1 | 1 | 26 | 15 |
+| Dec 12, 2026 | 0 | 0 | 21 | 18 |
+| Dec 11, 2026 | 0 | 0 | 55 | 47 |
+| Dec 10, 2026 | 0 | 0 | 50 | 28 |
+| Dec 9, 2026 | 1 | 1 | 63 | 56 |
+| Dec 8, 2026 | 2 | 2 | 29 | 20 |
+| Dec 7, 2026 | 0 | 0 | 41 | 13 |
+| Dec 6, 2026 | 8 | 3 | 38 | 26 |
+| Dec 5, 2026 | 1 | 1 | 15 | 15 |
+| Dec 4, 2026 | 1 | 1 | 26 | 24 |
+| Dec 3, 2026 | 3 | 3 | 103 | 51 |
+| Dec 2, 2026 | 0 | 0 | 83 | 41 |
+| Dec 1, 2026 | 1 | 1 | 12 | 10 |
+| Nov 30, 2026 | 35 | 1 | 25 | 20 |
+| Nov 29, 2026 | 0 | 0 | 46 | 14 |
+| Nov 28, 2026 | 10 | 10 | 22 | 16 |
+| Nov 27, 2026 | 1 | 1 | 153 | 145 |
+
+*Showing last 30 days. Full history available in the database (231 days total).*
+
+**Top Contributors**
+
+| Contributor | Commits |
+|-------------|--------|
+| thebenignhacker | 198 |
+| lication[bot] | 11 |
+| benignhacker-fleet[bot] | 5 |
+| rahul05ranjan | 1 |
+
+**Release Downloads** (59 total)
+
+| Release | Downloads |
+|---------|----------|
+| kit-2026-11-14 | 59 |
+
+
+**Insights**
+- Average: ~3 views/day, ~53 clones/day (last 30 days)
+- Peak traffic: Nov 30, 2026 with 35 views
 
 ---
 
 ## opena2a-standards/agent-identity-protocol
 
-**Summary** (290 days tracked)
+**Summary** (291 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
 | Views | 1,085 | 23 |
 | Unique Visitors | -- | 19 |
-| Clones | 4,249 | 345 |
-| Unique Cloners | -- | 80 |
+| Clones | 4,275 | 363 |
+| Unique Cloners | -- | 86 |
 | Stars | 3 | -- |
 | Forks | 0 | -- |
 
@@ -966,6 +967,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 0 | 0 | 26 | 11 |
 | Dec 24, 2026 | 5 | 5 | 140 | 41 |
 | Dec 23, 2026 | 6 | 2 | 171 | 24 |
 | Dec 22, 2026 | 4 | 4 | 0 | 0 |
@@ -995,9 +997,8 @@
 | Nov 28, 2026 | 0 | 0 | 2 | 2 |
 | Nov 27, 2026 | 1 | 1 | 1 | 1 |
 | Nov 26, 2026 | 10 | 1 | 5 | 3 |
-| Nov 25, 2026 | 3 | 3 | 17 | 7 |
 
-*Showing last 30 days. Full history available in the database (290 days total).*
+*Showing last 30 days. Full history available in the database (291 days total).*
 
 **Top Contributors**
 
@@ -1014,14 +1015,14 @@
 
 ## opena2a-standards/agent-threat-matrix
 
-**Summary** (289 days tracked)
+**Summary** (290 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 1,041 | 5 |
-| Unique Visitors | -- | 4 |
-| Clones | 3,472 | 199 |
-| Unique Cloners | -- | 67 |
+| Views | 1,043 | 6 |
+| Unique Visitors | -- | 5 |
+| Clones | 3,532 | 227 |
+| Unique Cloners | -- | 71 |
 | Stars | 5 | -- |
 | Forks | 1 | -- |
 
@@ -1035,6 +1036,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 2 | 2 | 60 | 15 |
 | Dec 24, 2026 | 1 | 1 | 77 | 22 |
 | Dec 23, 2026 | 0 | 0 | 38 | 13 |
 | Dec 22, 2026 | 0 | 0 | 4 | 3 |
@@ -1064,9 +1066,8 @@
 | Nov 28, 2026 | 2 | 2 | 17 | 10 |
 | Nov 27, 2026 | 9 | 9 | 6 | 3 |
 | Nov 26, 2026 | 34 | 1 | 7 | 2 |
-| Nov 25, 2026 | 0 | 0 | 29 | 16 |
 
-*Showing last 30 days. Full history available in the database (289 days total).*
+*Showing last 30 days. Full history available in the database (290 days total).*
 
 **Top Contributors**
 
@@ -1078,21 +1079,21 @@
 
 
 **Insights**
-- Average: ~4 views/day, ~13 clones/day (last 30 days)
+- Average: ~4 views/day, ~14 clones/day (last 30 days)
 - Peak traffic: Nov 30, 2026 with 34 views
 
 ---
 
 ## opena2a-standards/atx-spec
 
-**Summary** (229 days tracked)
+**Summary** (230 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 1,025 | 6 |
-| Unique Visitors | -- | 6 |
-| Clones | 5,328 | 286 |
-| Unique Cloners | -- | 65 |
+| Views | 1,027 | 8 |
+| Unique Visitors | -- | 8 |
+| Clones | 5,368 | 320 |
+| Unique Cloners | -- | 79 |
 | Stars | 1 | -- |
 | Forks | 0 | -- |
 
@@ -1106,6 +1107,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 2 | 2 | 40 | 16 |
 | Dec 24, 2026 | 2 | 2 | 113 | 33 |
 | Dec 23, 2026 | 0 | 0 | 152 | 28 |
 | Dec 22, 2026 | 1 | 1 | 0 | 0 |
@@ -1135,9 +1137,8 @@
 | Nov 28, 2026 | 0 | 0 | 4 | 4 |
 | Nov 27, 2026 | 0 | 0 | 72 | 3 |
 | Nov 26, 2026 | 25 | 1 | 85 | 4 |
-| Nov 25, 2026 | 1 | 1 | 51 | 18 |
 
-*Showing last 30 days. Full history available in the database (229 days total).*
+*Showing last 30 days. Full history available in the database (230 days total).*
 
 **Top Contributors**
 
@@ -1154,86 +1155,16 @@
 
 ---
 
-## opena2a-standards/agent-governance-spec
-
-**Summary** (310 days tracked)
-
-| Metric | All-Time Total | Last 14 Days (API) |
-|--------|---------------|-------------------|
-| Views | 888 | 5 |
-| Unique Visitors | -- | 3 |
-| Clones | 3,736 | 200 |
-| Unique Cloners | -- | 32 |
-| Stars | 2 | -- |
-| Forks | 0 | -- |
-
-**Top Referrers** (last 14 days)
-
-| Source | Views | Unique Visitors |
-|--------|-------|----------------|
-| github.com | 1 | 1 |
-
-**Daily Breakdown** (last 30 days)
-
-| Date | Views | Unique Visitors | Clones | Unique Cloners |
-|------|-------|-----------------|--------|----------------|
-| Dec 24, 2026 | 3 | 1 | 72 | 8 |
-| Dec 23, 2026 | 1 | 1 | 92 | 5 |
-| Dec 22, 2026 | 0 | 0 | 2 | 2 |
-| Dec 21, 2026 | 0 | 0 | 1 | 1 |
-| Dec 20, 2026 | 0 | 0 | 3 | 3 |
-| Dec 19, 2026 | 0 | 0 | 2 | 2 |
-| Dec 18, 2026 | 0 | 0 | 0 | 0 |
-| Dec 17, 2026 | 0 | 0 | 1 | 1 |
-| Dec 16, 2026 | 0 | 0 | 9 | 5 |
-| Dec 15, 2026 | 0 | 0 | 5 | 5 |
-| Dec 14, 2026 | 0 | 0 | 1 | 1 |
-| Dec 13, 2026 | 0 | 0 | 5 | 4 |
-| Dec 12, 2026 | 0 | 0 | 4 | 3 |
-| Dec 11, 2026 | 1 | 1 | 3 | 1 |
-| Dec 10, 2026 | 0 | 0 | 2 | 2 |
-| Dec 9, 2026 | 0 | 0 | 2 | 1 |
-| Dec 8, 2026 | 0 | 0 | 4 | 2 |
-| Dec 7, 2026 | 0 | 0 | 1 | 1 |
-| Dec 6, 2026 | 0 | 0 | 2 | 1 |
-| Dec 5, 2026 | 0 | 0 | 5 | 3 |
-| Dec 4, 2026 | 3 | 1 | 2 | 2 |
-| Dec 3, 2026 | 0 | 0 | 10 | 4 |
-| Dec 2, 2026 | 0 | 0 | 9 | 2 |
-| Dec 1, 2026 | 0 | 0 | 3 | 3 |
-| Nov 30, 2026 | 2 | 1 | 5 | 3 |
-| Nov 29, 2026 | 0 | 0 | 6 | 3 |
-| Nov 28, 2026 | 2 | 2 | 6 | 4 |
-| Nov 27, 2026 | 0 | 0 | 66 | 3 |
-| Nov 26, 2026 | 5 | 1 | 20 | 11 |
-| Nov 25, 2026 | 0 | 0 | 26 | 7 |
-
-*Showing last 30 days. Full history available in the database (310 days total).*
-
-**Top Contributors**
-
-| Contributor | Commits |
-|-------------|--------|
-| thebenignhacker | 80 |
-| benignhacker-fleet[bot] | 65 |
-| lication[bot] | 2 |
-
-
-**Insights**
-- Average: ~1 views/day, ~12 clones/day (last 30 days)
-
----
-
 ## opena2a-org/arp-guard
 
-**Summary** (126 days tracked)
+**Summary** (127 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 888 | 46 |
-| Unique Visitors | -- | 19 |
-| Clones | 4,731 | 628 |
-| Unique Cloners | -- | 167 |
+| Views | 891 | 49 |
+| Unique Visitors | -- | 22 |
+| Clones | 4,817 | 558 |
+| Unique Cloners | -- | 149 |
 | Stars | 4 | -- |
 | Forks | 1 | -- |
 
@@ -1241,13 +1172,14 @@
 
 | Source | Views | Unique Visitors |
 |--------|-------|----------------|
-| Google | 7 | 6 |
+| Google | 8 | 7 |
 | github.com | 1 | 1 |
 
 **Daily Breakdown** (last 30 days)
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 3 | 3 | 86 | 32 |
 | Dec 24, 2026 | 8 | 4 | 170 | 40 |
 | Dec 23, 2026 | 2 | 1 | 110 | 26 |
 | Dec 22, 2026 | 1 | 1 | 5 | 3 |
@@ -1277,9 +1209,8 @@
 | Nov 28, 2026 | 1 | 1 | 4 | 2 |
 | Nov 27, 2026 | 3 | 3 | 103 | 3 |
 | Nov 26, 2026 | 13 | 1 | 1 | 1 |
-| Nov 25, 2026 | 0 | 0 | 32 | 9 |
 
-*Showing last 30 days. Full history available in the database (126 days total).*
+*Showing last 30 days. Full history available in the database (127 days total).*
 
 **Top Contributors**
 
@@ -1290,21 +1221,91 @@
 
 
 **Insights**
-- Average: ~3 views/day, ~46 clones/day (last 30 days)
+- Average: ~3 views/day, ~48 clones/day (last 30 days)
 - Peak traffic: Nov 30, 2026 with 18 views
+
+---
+
+## opena2a-standards/agent-governance-spec
+
+**Summary** (311 days tracked)
+
+| Metric | All-Time Total | Last 14 Days (API) |
+|--------|---------------|-------------------|
+| Views | 890 | 6 |
+| Unique Visitors | -- | 4 |
+| Clones | 3,750 | 211 |
+| Unique Cloners | -- | 35 |
+| Stars | 2 | -- |
+| Forks | 0 | -- |
+
+**Top Referrers** (last 14 days)
+
+| Source | Views | Unique Visitors |
+|--------|-------|----------------|
+| github.com | 1 | 1 |
+
+**Daily Breakdown** (last 30 days)
+
+| Date | Views | Unique Visitors | Clones | Unique Cloners |
+|------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 2 | 2 | 14 | 4 |
+| Dec 24, 2026 | 3 | 1 | 72 | 8 |
+| Dec 23, 2026 | 1 | 1 | 92 | 5 |
+| Dec 22, 2026 | 0 | 0 | 2 | 2 |
+| Dec 21, 2026 | 0 | 0 | 1 | 1 |
+| Dec 20, 2026 | 0 | 0 | 3 | 3 |
+| Dec 19, 2026 | 0 | 0 | 2 | 2 |
+| Dec 18, 2026 | 0 | 0 | 0 | 0 |
+| Dec 17, 2026 | 0 | 0 | 1 | 1 |
+| Dec 16, 2026 | 0 | 0 | 9 | 5 |
+| Dec 15, 2026 | 0 | 0 | 5 | 5 |
+| Dec 14, 2026 | 0 | 0 | 1 | 1 |
+| Dec 13, 2026 | 0 | 0 | 5 | 4 |
+| Dec 12, 2026 | 0 | 0 | 4 | 3 |
+| Dec 11, 2026 | 1 | 1 | 3 | 1 |
+| Dec 10, 2026 | 0 | 0 | 2 | 2 |
+| Dec 9, 2026 | 0 | 0 | 2 | 1 |
+| Dec 8, 2026 | 0 | 0 | 4 | 2 |
+| Dec 7, 2026 | 0 | 0 | 1 | 1 |
+| Dec 6, 2026 | 0 | 0 | 2 | 1 |
+| Dec 5, 2026 | 0 | 0 | 5 | 3 |
+| Dec 4, 2026 | 3 | 1 | 2 | 2 |
+| Dec 3, 2026 | 0 | 0 | 10 | 4 |
+| Dec 2, 2026 | 0 | 0 | 9 | 2 |
+| Dec 1, 2026 | 0 | 0 | 3 | 3 |
+| Nov 30, 2026 | 2 | 1 | 5 | 3 |
+| Nov 29, 2026 | 0 | 0 | 6 | 3 |
+| Nov 28, 2026 | 2 | 2 | 6 | 4 |
+| Nov 27, 2026 | 0 | 0 | 66 | 3 |
+| Nov 26, 2026 | 5 | 1 | 20 | 11 |
+
+*Showing last 30 days. Full history available in the database (311 days total).*
+
+**Top Contributors**
+
+| Contributor | Commits |
+|-------------|--------|
+| thebenignhacker | 80 |
+| benignhacker-fleet[bot] | 65 |
+| lication[bot] | 2 |
+
+
+**Insights**
+- Average: ~1 views/day, ~12 clones/day (last 30 days)
 
 ---
 
 ## opena2a-standards/agent-authorization-protocol
 
-**Summary** (217 days tracked)
+**Summary** (218 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 859 | 20 |
-| Unique Visitors | -- | 12 |
-| Clones | 4,850 | 414 |
-| Unique Cloners | -- | 88 |
+| Views | 860 | 20 |
+| Unique Visitors | -- | 13 |
+| Clones | 4,885 | 448 |
+| Unique Cloners | -- | 101 |
 | Stars | 1 | -- |
 | Forks | 0 | -- |
 
@@ -1318,6 +1319,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 26, 2026 | 1 | 1 | 35 | 13 |
 | Dec 25, 2026 | 0 | 0 | 51 | 16 |
 | Dec 24, 2026 | 5 | 5 | 203 | 47 |
 | Dec 23, 2026 | 0 | 0 | 142 | 20 |
@@ -1347,9 +1349,8 @@
 | Nov 29, 2026 | 4 | 4 | 2 | 2 |
 | Nov 28, 2026 | 1 | 1 | 2 | 2 |
 | Nov 27, 2026 | 0 | 0 | 75 | 2 |
-| Nov 26, 2026 | 6 | 2 | 4 | 2 |
 
-*Showing last 30 days. Full history available in the database (217 days total).*
+*Showing last 30 days. Full history available in the database (218 days total).*
 
 **Top Contributors**
 
@@ -1360,20 +1361,20 @@
 
 
 **Insights**
-- Average: ~1 views/day, ~19 clones/day (last 30 days)
+- Average: ~1 views/day, ~20 clones/day (last 30 days)
 
 ---
 
 ## opena2a-org/aicomply
 
-**Summary** (227 days tracked)
+**Summary** (228 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 855 | 7 |
-| Unique Visitors | -- | 7 |
-| Clones | 5,161 | 249 |
-| Unique Cloners | -- | 76 |
+| Views | 859 | 11 |
+| Unique Visitors | -- | 10 |
+| Clones | 5,428 | 513 |
+| Unique Cloners | -- | 130 |
 | Stars | 1 | -- |
 | Forks | 1 | -- |
 
@@ -1381,12 +1382,15 @@
 
 | Source | Views | Unique Visitors |
 |--------|-------|----------------|
+| github.com | 3 | 3 |
+| Google | 1 | 1 |
 | search.brave.com | 1 | 1 |
 
 **Daily Breakdown** (last 30 days)
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 4 | 3 | 267 | 61 |
 | Dec 24, 2026 | 0 | 0 | 166 | 35 |
 | Dec 23, 2026 | 0 | 0 | 8 | 4 |
 | Dec 22, 2026 | 1 | 1 | 15 | 5 |
@@ -1416,9 +1420,8 @@
 | Nov 28, 2026 | 0 | 0 | 5 | 3 |
 | Nov 27, 2026 | 0 | 0 | 118 | 6 |
 | Nov 26, 2026 | 5 | 1 | 11 | 7 |
-| Nov 25, 2026 | 2 | 2 | 71 | 29 |
 
-*Showing last 30 days. Full history available in the database (227 days total).*
+*Showing last 30 days. Full history available in the database (228 days total).*
 
 **Top Contributors**
 
@@ -1429,7 +1432,7 @@
 
 
 **Insights**
-- Average: ~1 views/day, ~31 clones/day (last 30 days)
+- Average: ~1 views/day, ~38 clones/day (last 30 days)
 
 ---
 
@@ -1506,14 +1509,14 @@
 
 ## opena2a-standards/opena2a-parity
 
-**Summary** (243 days tracked)
+**Summary** (244 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
 | Views | 708 | 8 |
 | Unique Visitors | -- | 4 |
-| Clones | 6,086 | 516 |
-| Unique Cloners | -- | 61 |
+| Clones | 6,195 | 613 |
+| Unique Cloners | -- | 66 |
 | Stars | 0 | -- |
 | Forks | 0 | -- |
 
@@ -1527,6 +1530,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 0 | 0 | 109 | 11 |
 | Dec 24, 2026 | 1 | 1 | 271 | 17 |
 | Dec 23, 2026 | 0 | 0 | 198 | 25 |
 | Dec 22, 2026 | 0 | 0 | 0 | 0 |
@@ -1556,9 +1560,8 @@
 | Nov 28, 2026 | 0 | 0 | 3 | 2 |
 | Nov 27, 2026 | 3 | 3 | 241 | 11 |
 | Nov 26, 2026 | 6 | 1 | 540 | 4 |
-| Nov 25, 2026 | 0 | 0 | 488 | 6 |
 
-*Showing last 30 days. Full history available in the database (243 days total).*
+*Showing last 30 days. Full history available in the database (244 days total).*
 
 **Top Contributors**
 
@@ -1570,7 +1573,7 @@
 
 
 **Insights**
-- Average: ~1 views/day, ~80 clones/day (last 30 days)
+- Average: ~1 views/day, ~67 clones/day (last 30 days)
 
 ---
 
@@ -1782,85 +1785,16 @@
 
 ---
 
-## opena2a-standards/did-method-opena2a
-
-**Summary** (216 days tracked)
-
-| Metric | All-Time Total | Last 14 Days (API) |
-|--------|---------------|-------------------|
-| Views | 453 | 2 |
-| Unique Visitors | -- | 2 |
-| Clones | 2,820 | 190 |
-| Unique Cloners | -- | 20 |
-| Stars | 1 | -- |
-| Forks | 0 | -- |
-
-**Top Referrers** (last 14 days)
-
-| Source | Views | Unique Visitors |
-|--------|-------|----------------|
-| github.com | 1 | 1 |
-
-**Daily Breakdown** (last 30 days)
-
-| Date | Views | Unique Visitors | Clones | Unique Cloners |
-|------|-------|-----------------|--------|----------------|
-| Dec 24, 2026 | 1 | 1 | 80 | 9 |
-| Dec 23, 2026 | 0 | 0 | 90 | 3 |
-| Dec 22, 2026 | 0 | 0 | 0 | 0 |
-| Dec 21, 2026 | 0 | 0 | 2 | 2 |
-| Dec 20, 2026 | 0 | 0 | 1 | 1 |
-| Dec 19, 2026 | 0 | 0 | 1 | 1 |
-| Dec 18, 2026 | 0 | 0 | 0 | 0 |
-| Dec 17, 2026 | 1 | 1 | 1 | 1 |
-| Dec 16, 2026 | 0 | 0 | 3 | 2 |
-| Dec 15, 2026 | 0 | 0 | 2 | 2 |
-| Dec 14, 2026 | 0 | 0 | 0 | 0 |
-| Dec 13, 2026 | 0 | 0 | 6 | 5 |
-| Dec 12, 2026 | 0 | 0 | 1 | 1 |
-| Dec 11, 2026 | 0 | 0 | 3 | 1 |
-| Dec 10, 2026 | 1 | 1 | 4 | 2 |
-| Dec 9, 2026 | 0 | 0 | 3 | 2 |
-| Dec 8, 2026 | 0 | 0 | 3 | 1 |
-| Dec 7, 2026 | 0 | 0 | 3 | 3 |
-| Dec 6, 2026 | 0 | 0 | 3 | 2 |
-| Dec 5, 2026 | 0 | 0 | 2 | 2 |
-| Dec 4, 2026 | 0 | 0 | 1 | 1 |
-| Dec 3, 2026 | 0 | 0 | 5 | 3 |
-| Dec 2, 2026 | 1 | 1 | 8 | 1 |
-| Dec 1, 2026 | 0 | 0 | 2 | 2 |
-| Nov 30, 2026 | 0 | 0 | 4 | 2 |
-| Nov 29, 2026 | 1 | 1 | 4 | 3 |
-| Nov 28, 2026 | 1 | 1 | 1 | 1 |
-| Nov 27, 2026 | 0 | 0 | 2 | 2 |
-| Nov 26, 2026 | 0 | 0 | 4 | 2 |
-| Nov 25, 2026 | 1 | 1 | 16 | 6 |
-
-*Showing last 30 days. Full history available in the database (216 days total).*
-
-**Top Contributors**
-
-| Contributor | Commits |
-|-------------|--------|
-| thebenignhacker | 43 |
-| lication[bot] | 3 |
-
-
-**Insights**
-- Average: ~0 views/day, ~9 clones/day (last 30 days)
-
----
-
 ## opena2a-standards/a2a-idf-conformance
 
-**Summary** (242 days tracked)
+**Summary** (243 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 452 | 6 |
-| Unique Visitors | -- | 6 |
-| Clones | 1,333 | 32 |
-| Unique Cloners | -- | 24 |
+| Views | 453 | 5 |
+| Unique Visitors | -- | 5 |
+| Clones | 1,336 | 35 |
+| Unique Cloners | -- | 26 |
 | Stars | 1 | -- |
 | Forks | 1 | -- |
 
@@ -1874,6 +1808,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 1 | 1 | 3 | 2 |
 | Dec 24, 2026 | 0 | 0 | 5 | 4 |
 | Dec 23, 2026 | 0 | 0 | 9 | 6 |
 | Dec 22, 2026 | 0 | 0 | 1 | 1 |
@@ -1903,9 +1838,8 @@
 | Nov 28, 2026 | 0 | 0 | 2 | 2 |
 | Nov 27, 2026 | 1 | 1 | 3 | 2 |
 | Nov 26, 2026 | 0 | 0 | 32 | 18 |
-| Nov 25, 2026 | 3 | 2 | 31 | 6 |
 
-*Showing last 30 days. Full history available in the database (242 days total).*
+*Showing last 30 days. Full history available in the database (243 days total).*
 
 **Top Contributors**
 
@@ -1917,7 +1851,76 @@
 
 
 **Insights**
-- Average: ~0 views/day, ~7 clones/day (last 30 days)
+- Average: ~0 views/day, ~6 clones/day (last 30 days)
+
+---
+
+## opena2a-standards/did-method-opena2a
+
+**Summary** (217 days tracked)
+
+| Metric | All-Time Total | Last 14 Days (API) |
+|--------|---------------|-------------------|
+| Views | 453 | 2 |
+| Unique Visitors | -- | 2 |
+| Clones | 2,834 | 201 |
+| Unique Cloners | -- | 23 |
+| Stars | 1 | -- |
+| Forks | 0 | -- |
+
+**Top Referrers** (last 14 days)
+
+| Source | Views | Unique Visitors |
+|--------|-------|----------------|
+| github.com | 1 | 1 |
+
+**Daily Breakdown** (last 30 days)
+
+| Date | Views | Unique Visitors | Clones | Unique Cloners |
+|------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 0 | 0 | 14 | 4 |
+| Dec 24, 2026 | 1 | 1 | 80 | 9 |
+| Dec 23, 2026 | 0 | 0 | 90 | 3 |
+| Dec 22, 2026 | 0 | 0 | 0 | 0 |
+| Dec 21, 2026 | 0 | 0 | 2 | 2 |
+| Dec 20, 2026 | 0 | 0 | 1 | 1 |
+| Dec 19, 2026 | 0 | 0 | 1 | 1 |
+| Dec 18, 2026 | 0 | 0 | 0 | 0 |
+| Dec 17, 2026 | 1 | 1 | 1 | 1 |
+| Dec 16, 2026 | 0 | 0 | 3 | 2 |
+| Dec 15, 2026 | 0 | 0 | 2 | 2 |
+| Dec 14, 2026 | 0 | 0 | 0 | 0 |
+| Dec 13, 2026 | 0 | 0 | 6 | 5 |
+| Dec 12, 2026 | 0 | 0 | 1 | 1 |
+| Dec 11, 2026 | 0 | 0 | 3 | 1 |
+| Dec 10, 2026 | 1 | 1 | 4 | 2 |
+| Dec 9, 2026 | 0 | 0 | 3 | 2 |
+| Dec 8, 2026 | 0 | 0 | 3 | 1 |
+| Dec 7, 2026 | 0 | 0 | 3 | 3 |
+| Dec 6, 2026 | 0 | 0 | 3 | 2 |
+| Dec 5, 2026 | 0 | 0 | 2 | 2 |
+| Dec 4, 2026 | 0 | 0 | 1 | 1 |
+| Dec 3, 2026 | 0 | 0 | 5 | 3 |
+| Dec 2, 2026 | 1 | 1 | 8 | 1 |
+| Dec 1, 2026 | 0 | 0 | 2 | 2 |
+| Nov 30, 2026 | 0 | 0 | 4 | 2 |
+| Nov 29, 2026 | 1 | 1 | 4 | 3 |
+| Nov 28, 2026 | 1 | 1 | 1 | 1 |
+| Nov 27, 2026 | 0 | 0 | 2 | 2 |
+| Nov 26, 2026 | 0 | 0 | 4 | 2 |
+
+*Showing last 30 days. Full history available in the database (217 days total).*
+
+**Top Contributors**
+
+| Contributor | Commits |
+|-------------|--------|
+| thebenignhacker | 43 |
+| lication[bot] | 3 |
+
+
+**Insights**
+- Average: ~0 views/day, ~8 clones/day (last 30 days)
 
 ---
 
@@ -1991,14 +1994,14 @@
 
 ## opena2a-org/homebrew-tap
 
-**Summary** (311 days tracked)
+**Summary** (312 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
 | Views | 419 | 4 |
 | Unique Visitors | -- | 4 |
-| Clones | 2,389 | 20 |
-| Unique Cloners | -- | 15 |
+| Clones | 2,390 | 20 |
+| Unique Cloners | -- | 16 |
 | Stars | 1 | -- |
 | Forks | 1 | -- |
 
@@ -2012,6 +2015,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 0 | 0 | 1 | 1 |
 | Dec 24, 2026 | 0 | 0 | 2 | 2 |
 | Dec 23, 2026 | 0 | 0 | 4 | 3 |
 | Dec 22, 2026 | 1 | 1 | 2 | 2 |
@@ -2041,9 +2045,8 @@
 | Nov 28, 2026 | 0 | 0 | 1 | 1 |
 | Nov 27, 2026 | 0 | 0 | 1 | 1 |
 | Nov 26, 2026 | 1 | 1 | 7 | 4 |
-| Nov 25, 2026 | 0 | 0 | 7 | 6 |
 
-*Showing last 30 days. Full history available in the database (311 days total).*
+*Showing last 30 days. Full history available in the database (312 days total).*
 
 **Top Contributors**
 
@@ -2059,14 +2062,14 @@
 
 ## opena2a-org/.github
 
-**Summary** (320 days tracked)
+**Summary** (322 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
 | Views | 388 | 1 |
 | Unique Visitors | -- | 1 |
-| Clones | 1,140 | 41 |
-| Unique Cloners | -- | 24 |
+| Clones | 1,150 | 50 |
+| Unique Cloners | -- | 31 |
 | Stars | 1 | -- |
 | Forks | 0 | -- |
 
@@ -2080,6 +2083,8 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 26, 2026 | 0 | 0 | 5 | 4 |
+| Dec 25, 2026 | 0 | 0 | 5 | 4 |
 | Dec 24, 2026 | 0 | 0 | 19 | 10 |
 | Dec 23, 2026 | 0 | 0 | 2 | 2 |
 | Dec 22, 2026 | 0 | 0 | 3 | 3 |
@@ -2108,10 +2113,8 @@
 | Nov 29, 2026 | 0 | 0 | 2 | 2 |
 | Nov 28, 2026 | 0 | 0 | 2 | 2 |
 | Nov 27, 2026 | 0 | 0 | 0 | 0 |
-| Nov 26, 2026 | 0 | 0 | 2 | 2 |
-| Nov 25, 2026 | 0 | 0 | 24 | 5 |
 
-*Showing last 30 days. Full history available in the database (320 days total).*
+*Showing last 30 days. Full history available in the database (322 days total).*
 
 **Top Contributors**
 
@@ -2122,7 +2125,7 @@
 
 
 **Insights**
-- Average: ~0 views/day, ~4 clones/day (last 30 days)
+- Average: ~0 views/day, ~3 clones/day (last 30 days)
 
 ---
 
@@ -2197,14 +2200,14 @@
 
 ## opena2a-standards/aiis-signatures
 
-**Summary** (269 days tracked)
+**Summary** (271 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 226 | 8 |
-| Unique Visitors | -- | 7 |
-| Clones | 1,530 | 153 |
-| Unique Cloners | -- | 60 |
+| Views | 226 | 6 |
+| Unique Visitors | -- | 5 |
+| Clones | 1,560 | 181 |
+| Unique Cloners | -- | 68 |
 | Stars | 1 | -- |
 | Forks | 0 | -- |
 
@@ -2218,6 +2221,8 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 26, 2026 | 0 | 0 | 15 | 5 |
+| Dec 25, 2026 | 0 | 0 | 15 | 5 |
 | Dec 24, 2026 | 0 | 0 | 63 | 28 |
 | Dec 23, 2026 | 0 | 0 | 63 | 25 |
 | Dec 22, 2026 | 0 | 0 | 4 | 2 |
@@ -2246,10 +2251,8 @@
 | Nov 29, 2026 | 0 | 0 | 2 | 2 |
 | Nov 28, 2026 | 2 | 2 | 1 | 1 |
 | Nov 27, 2026 | 5 | 2 | 2 | 2 |
-| Nov 26, 2026 | 2 | 1 | 1 | 1 |
-| Nov 25, 2026 | 0 | 0 | 7 | 5 |
 
-*Showing last 30 days. Full history available in the database (269 days total).*
+*Showing last 30 days. Full history available in the database (271 days total).*
 
 **Top Contributors**
 
@@ -2266,14 +2269,14 @@
 
 ## opena2a-org/trust-badge-action
 
-**Summary** (301 days tracked)
+**Summary** (302 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
 | Views | 209 | 3 |
 | Unique Visitors | -- | 3 |
-| Clones | 1,129 | 39 |
-| Unique Cloners | -- | 27 |
+| Clones | 1,140 | 48 |
+| Unique Cloners | -- | 31 |
 | Stars | 2 | -- |
 | Forks | 0 | -- |
 
@@ -2287,6 +2290,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 0 | 0 | 11 | 6 |
 | Dec 24, 2026 | 1 | 1 | 21 | 13 |
 | Dec 23, 2026 | 0 | 0 | 2 | 2 |
 | Dec 22, 2026 | 0 | 0 | 1 | 1 |
@@ -2316,9 +2320,8 @@
 | Nov 28, 2026 | 0 | 0 | 0 | 0 |
 | Nov 27, 2026 | 0 | 0 | 27 | 1 |
 | Nov 26, 2026 | 1 | 1 | 1 | 1 |
-| Nov 25, 2026 | 0 | 0 | 6 | 5 |
 
-*Showing last 30 days. Full history available in the database (301 days total).*
+*Showing last 30 days. Full history available in the database (302 days total).*
 
 **Top Contributors**
 
@@ -2335,14 +2338,14 @@
 
 ## opena2a-standards/aip-conformance
 
-**Summary** (217 days tracked)
+**Summary** (218 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
 | Views | 200 | 7 |
 | Unique Visitors | -- | 7 |
-| Clones | 3,929 | 759 |
-| Unique Cloners | -- | 183 |
+| Clones | 3,979 | 806 |
+| Unique Cloners | -- | 192 |
 | Stars | 1 | -- |
 | Forks | 0 | -- |
 
@@ -2356,6 +2359,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 26, 2026 | 0 | 0 | 50 | 15 |
 | Dec 25, 2026 | 2 | 2 | 84 | 24 |
 | Dec 24, 2026 | 1 | 1 | 313 | 90 |
 | Dec 23, 2026 | 0 | 0 | 302 | 47 |
@@ -2385,9 +2389,8 @@
 | Nov 29, 2026 | 0 | 0 | 5 | 3 |
 | Nov 28, 2026 | 0 | 0 | 3 | 3 |
 | Nov 27, 2026 | 3 | 2 | 5 | 3 |
-| Nov 26, 2026 | 6 | 1 | 4 | 2 |
 
-*Showing last 30 days. Full history available in the database (217 days total).*
+*Showing last 30 days. Full history available in the database (218 days total).*
 
 **Top Contributors**
 
@@ -2399,7 +2402,7 @@
 
 
 **Insights**
-- Average: ~1 views/day, ~28 clones/day (last 30 days)
+- Average: ~1 views/day, ~30 clones/day (last 30 days)
 
 ---
 
@@ -2473,7 +2476,7 @@
 
 ## ecolibria/crypto-census-data
 
-**Summary** (94 days tracked)
+**Summary** (95 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
@@ -2494,6 +2497,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 0 | 0 | 0 | 0 |
 | Dec 24, 2026 | 0 | 0 | 1 | 1 |
 | Dec 23, 2026 | 0 | 0 | 0 | 0 |
 | Dec 22, 2026 | 0 | 0 | 2 | 2 |
@@ -2523,9 +2527,8 @@
 | Nov 28, 2026 | 0 | 0 | 1 | 1 |
 | Nov 27, 2026 | 0 | 0 | 35 | 5 |
 | Nov 26, 2026 | 3 | 1 | 35 | 6 |
-| Nov 25, 2026 | 0 | 0 | 1 | 1 |
 
-*Showing last 30 days. Full history available in the database (94 days total).*
+*Showing last 30 days. Full history available in the database (95 days total).*
 
 **Top Contributors**
 
@@ -2542,14 +2545,14 @@
 
 ## opena2a-standards/atp-conformance
 
-**Summary** (216 days tracked)
+**Summary** (217 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
 | Views | 156 | 3 |
 | Unique Visitors | -- | 3 |
-| Clones | 3,318 | 257 |
-| Unique Cloners | -- | 42 |
+| Clones | 3,406 | 341 |
+| Unique Cloners | -- | 68 |
 | Stars | 1 | -- |
 | Forks | 0 | -- |
 
@@ -2563,6 +2566,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 0 | 0 | 88 | 30 |
 | Dec 24, 2026 | 0 | 0 | 143 | 28 |
 | Dec 23, 2026 | 0 | 0 | 90 | 3 |
 | Dec 22, 2026 | 0 | 0 | 1 | 1 |
@@ -2592,9 +2596,8 @@
 | Nov 28, 2026 | 2 | 2 | 2 | 2 |
 | Nov 27, 2026 | 0 | 0 | 2 | 2 |
 | Nov 26, 2026 | 0 | 0 | 4 | 2 |
-| Nov 25, 2026 | 0 | 0 | 16 | 4 |
 
-*Showing last 30 days. Full history available in the database (216 days total).*
+*Showing last 30 days. Full history available in the database (217 days total).*
 
 **Top Contributors**
 
@@ -2606,7 +2609,7 @@
 
 
 **Insights**
-- Average: ~0 views/day, ~11 clones/day (last 30 days)
+- Average: ~0 views/day, ~13 clones/day (last 30 days)
 
 ---
 
@@ -2681,13 +2684,13 @@
 
 ## opena2a-org/agent-hardening-guide
 
-**Summary** (273 days tracked)
+**Summary** (274 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
-| Views | 133 | 12 |
+| Views | 134 | 12 |
 | Unique Visitors | -- | 11 |
-| Clones | 379 | 22 |
+| Clones | 381 | 21 |
 | Unique Cloners | -- | 18 |
 | Stars | 3 | -- |
 | Forks | 2 | -- |
@@ -2705,6 +2708,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 1 | 1 | 2 | 2 |
 | Dec 24, 2026 | 2 | 2 | 2 | 2 |
 | Dec 23, 2026 | 1 | 1 | 1 | 1 |
 | Dec 22, 2026 | 1 | 1 | 1 | 1 |
@@ -2734,9 +2738,8 @@
 | Nov 28, 2026 | 0 | 0 | 0 | 0 |
 | Nov 27, 2026 | 1 | 1 | 4 | 4 |
 | Nov 26, 2026 | 0 | 0 | 2 | 2 |
-| Nov 25, 2026 | 0 | 0 | 15 | 2 |
 
-*Showing last 30 days. Full history available in the database (273 days total).*
+*Showing last 30 days. Full history available in the database (274 days total).*
 
 **Top Contributors**
 
@@ -2752,14 +2755,14 @@
 
 ## opena2a-standards/otel-semconv-agent-identity
 
-**Summary** (233 days tracked)
+**Summary** (234 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
 | Views | 90 | 2 |
 | Unique Visitors | -- | 2 |
-| Clones | 376 | 10 |
-| Unique Cloners | -- | 9 |
+| Clones | 377 | 11 |
+| Unique Cloners | -- | 10 |
 | Stars | 2 | -- |
 | Forks | 0 | -- |
 
@@ -2773,6 +2776,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 0 | 0 | 1 | 1 |
 | Dec 24, 2026 | 1 | 1 | 0 | 0 |
 | Dec 23, 2026 | 0 | 0 | 3 | 2 |
 | Dec 22, 2026 | 0 | 0 | 2 | 2 |
@@ -2802,9 +2806,8 @@
 | Nov 28, 2026 | 0 | 0 | 1 | 1 |
 | Nov 27, 2026 | 0 | 0 | 9 | 1 |
 | Nov 26, 2026 | 0 | 0 | 0 | 0 |
-| Nov 25, 2026 | 0 | 0 | 5 | 3 |
 
-*Showing last 30 days. Full history available in the database (233 days total).*
+*Showing last 30 days. Full history available in the database (234 days total).*
 
 **Top Contributors**
 
@@ -2889,14 +2892,14 @@
 
 ## opena2a-org/trust-gate
 
-**Summary** (312 days tracked)
+**Summary** (313 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
 | Views | 84 | 2 |
 | Unique Visitors | -- | 2 |
-| Clones | 527 | 34 |
-| Unique Cloners | -- | 24 |
+| Clones | 531 | 37 |
+| Unique Cloners | -- | 26 |
 | Stars | 2 | -- |
 | Forks | 0 | -- |
 
@@ -2910,6 +2913,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 0 | 0 | 4 | 4 |
 | Dec 24, 2026 | 0 | 0 | 18 | 12 |
 | Dec 23, 2026 | 0 | 0 | 2 | 2 |
 | Dec 22, 2026 | 0 | 0 | 1 | 1 |
@@ -2939,9 +2943,8 @@
 | Nov 28, 2026 | 0 | 0 | 0 | 0 |
 | Nov 27, 2026 | 0 | 0 | 1 | 1 |
 | Nov 26, 2026 | 0 | 0 | 1 | 1 |
-| Nov 25, 2026 | 0 | 0 | 4 | 3 |
 
-*Showing last 30 days. Full history available in the database (312 days total).*
+*Showing last 30 days. Full history available in the database (313 days total).*
 
 **Top Contributors**
 
@@ -3025,6 +3028,77 @@
 
 ---
 
+## opena2a-standards/ai-safety-txt
+
+**Summary** (185 days tracked)
+
+| Metric | All-Time Total | Last 14 Days (API) |
+|--------|---------------|-------------------|
+| Views | 59 | 11 |
+| Unique Visitors | -- | 2 |
+| Clones | 397 | 32 |
+| Unique Cloners | -- | 22 |
+| Stars | 1 | -- |
+| Forks | 0 | -- |
+
+**Top Referrers** (last 14 days)
+
+| Source | Views | Unique Visitors |
+|--------|-------|----------------|
+| github.com | 4 | 1 |
+| specs.opena2a.org | 1 | 1 |
+
+**Daily Breakdown** (last 30 days)
+
+| Date | Views | Unique Visitors | Clones | Unique Cloners |
+|------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 11 | 2 | 11 | 6 |
+| Dec 24, 2026 | 0 | 0 | 14 | 10 |
+| Dec 23, 2026 | 0 | 0 | 3 | 2 |
+| Dec 22, 2026 | 0 | 0 | 0 | 0 |
+| Dec 21, 2026 | 0 | 0 | 3 | 3 |
+| Dec 20, 2026 | 0 | 0 | 0 | 0 |
+| Dec 19, 2026 | 0 | 0 | 0 | 0 |
+| Dec 18, 2026 | 0 | 0 | 0 | 0 |
+| Dec 17, 2026 | 0 | 0 | 0 | 0 |
+| Dec 16, 2026 | 0 | 0 | 1 | 1 |
+| Dec 15, 2026 | 0 | 0 | 0 | 0 |
+| Dec 14, 2026 | 0 | 0 | 0 | 0 |
+| Dec 13, 2026 | 0 | 0 | 0 | 0 |
+| Dec 12, 2026 | 0 | 0 | 0 | 0 |
+| Dec 11, 2026 | 1 | 1 | 0 | 0 |
+| Dec 10, 2026 | 0 | 0 | 1 | 1 |
+| Dec 9, 2026 | 0 | 0 | 1 | 1 |
+| Dec 8, 2026 | 0 | 0 | 0 | 0 |
+| Dec 7, 2026 | 0 | 0 | 0 | 0 |
+| Dec 6, 2026 | 0 | 0 | 1 | 1 |
+| Dec 5, 2026 | 0 | 0 | 2 | 2 |
+| Dec 4, 2026 | 0 | 0 | 1 | 1 |
+| Dec 3, 2026 | 0 | 0 | 3 | 1 |
+| Dec 2, 2026 | 0 | 0 | 0 | 0 |
+| Dec 1, 2026 | 1 | 1 | 2 | 2 |
+| Nov 30, 2026 | 0 | 0 | 0 | 0 |
+| Nov 29, 2026 | 0 | 0 | 0 | 0 |
+| Nov 28, 2026 | 1 | 1 | 0 | 0 |
+| Nov 27, 2026 | 0 | 0 | 0 | 0 |
+| Nov 26, 2026 | 0 | 0 | 2 | 2 |
+
+*Showing last 30 days. Full history available in the database (185 days total).*
+
+**Top Contributors**
+
+| Contributor | Commits |
+|-------------|--------|
+| thebenignhacker | 16 |
+| lication[bot] | 1 |
+
+
+**Insights**
+- Average: ~0 views/day, ~2 clones/day (last 30 days)
+- Peak traffic: Dec 25, 2026 with 11 views
+
+---
+
 ## opena2a-org/opena2a-website
 
 **Summary** (3 days tracked)
@@ -3062,85 +3136,16 @@
 
 ---
 
-## opena2a-standards/ai-safety-txt
-
-**Summary** (184 days tracked)
-
-| Metric | All-Time Total | Last 14 Days (API) |
-|--------|---------------|-------------------|
-| Views | 48 | 1 |
-| Unique Visitors | -- | 1 |
-| Clones | 386 | 21 |
-| Unique Cloners | -- | 16 |
-| Stars | 1 | -- |
-| Forks | 0 | -- |
-
-**Top Referrers** (last 14 days)
-
-| Source | Views | Unique Visitors |
-|--------|-------|----------------|
-| Google | 1 | 1 |
-
-**Daily Breakdown** (last 30 days)
-
-| Date | Views | Unique Visitors | Clones | Unique Cloners |
-|------|-------|-----------------|--------|----------------|
-| Dec 24, 2026 | 0 | 0 | 14 | 10 |
-| Dec 23, 2026 | 0 | 0 | 3 | 2 |
-| Dec 22, 2026 | 0 | 0 | 0 | 0 |
-| Dec 21, 2026 | 0 | 0 | 3 | 3 |
-| Dec 20, 2026 | 0 | 0 | 0 | 0 |
-| Dec 19, 2026 | 0 | 0 | 0 | 0 |
-| Dec 18, 2026 | 0 | 0 | 0 | 0 |
-| Dec 17, 2026 | 0 | 0 | 0 | 0 |
-| Dec 16, 2026 | 0 | 0 | 1 | 1 |
-| Dec 15, 2026 | 0 | 0 | 0 | 0 |
-| Dec 14, 2026 | 0 | 0 | 0 | 0 |
-| Dec 13, 2026 | 0 | 0 | 0 | 0 |
-| Dec 12, 2026 | 0 | 0 | 0 | 0 |
-| Dec 11, 2026 | 1 | 1 | 0 | 0 |
-| Dec 10, 2026 | 0 | 0 | 1 | 1 |
-| Dec 9, 2026 | 0 | 0 | 1 | 1 |
-| Dec 8, 2026 | 0 | 0 | 0 | 0 |
-| Dec 7, 2026 | 0 | 0 | 0 | 0 |
-| Dec 6, 2026 | 0 | 0 | 1 | 1 |
-| Dec 5, 2026 | 0 | 0 | 2 | 2 |
-| Dec 4, 2026 | 0 | 0 | 1 | 1 |
-| Dec 3, 2026 | 0 | 0 | 3 | 1 |
-| Dec 2, 2026 | 0 | 0 | 0 | 0 |
-| Dec 1, 2026 | 1 | 1 | 2 | 2 |
-| Nov 30, 2026 | 0 | 0 | 0 | 0 |
-| Nov 29, 2026 | 0 | 0 | 0 | 0 |
-| Nov 28, 2026 | 1 | 1 | 0 | 0 |
-| Nov 27, 2026 | 0 | 0 | 0 | 0 |
-| Nov 26, 2026 | 0 | 0 | 2 | 2 |
-| Nov 25, 2026 | 0 | 0 | 4 | 2 |
-
-*Showing last 30 days. Full history available in the database (184 days total).*
-
-**Top Contributors**
-
-| Contributor | Commits |
-|-------------|--------|
-| thebenignhacker | 16 |
-| lication[bot] | 1 |
-
-
-**Insights**
-- Average: ~0 views/day, ~1 clones/day (last 30 days)
-
----
-
 ## opena2a-org/three-party-demo
 
-**Summary** (53 days tracked)
+**Summary** (54 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
 | Views | 37 | 5 |
 | Unique Visitors | -- | 3 |
-| Clones | 979 | 40 |
-| Unique Cloners | -- | 32 |
+| Clones | 983 | 40 |
+| Unique Cloners | -- | 31 |
 | Stars | 1 | -- |
 | Forks | 1 | -- |
 
@@ -3154,6 +3159,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 26, 2026 | 0 | 0 | 4 | 4 |
 | Dec 25, 2026 | 0 | 0 | 1 | 1 |
 | Dec 24, 2026 | 0 | 0 | 1 | 1 |
 | Dec 23, 2026 | 1 | 1 | 2 | 2 |
@@ -3183,9 +3189,8 @@
 | Nov 29, 2026 | 1 | 1 | 2 | 2 |
 | Nov 28, 2026 | 0 | 0 | 2 | 2 |
 | Nov 27, 2026 | 0 | 0 | 1 | 1 |
-| Nov 26, 2026 | 1 | 1 | 4 | 4 |
 
-*Showing last 30 days. Full history available in the database (53 days total).*
+*Showing last 30 days. Full history available in the database (54 days total).*
 
 **Top Contributors**
 
@@ -3196,7 +3201,7 @@
 
 
 **Insights**
-- Average: ~1 views/day, ~16 clones/day (last 30 days)
+- Average: ~0 views/day, ~16 clones/day (last 30 days)
 
 ---
 
@@ -3263,14 +3268,14 @@
 
 ## ecolibria/enterprise-workforce-agents
 
-**Summary** (273 days tracked)
+**Summary** (275 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
 | Views | 24 | 0 |
 | Unique Visitors | -- | 0 |
-| Clones | 108 | 4 |
-| Unique Cloners | -- | 4 |
+| Clones | 109 | 5 |
+| Unique Cloners | -- | 5 |
 | Stars | 0 | -- |
 | Forks | 0 | -- |
 
@@ -3284,6 +3289,8 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 26, 2026 | 0 | 0 | 1 | 1 |
+| Dec 25, 2026 | 0 | 0 | 0 | 0 |
 | Dec 24, 2026 | 0 | 0 | 0 | 0 |
 | Dec 23, 2026 | 0 | 0 | 0 | 0 |
 | Dec 22, 2026 | 0 | 0 | 2 | 2 |
@@ -3312,10 +3319,8 @@
 | Nov 29, 2026 | 0 | 0 | 0 | 0 |
 | Nov 28, 2026 | 0 | 0 | 0 | 0 |
 | Nov 27, 2026 | 0 | 0 | 0 | 0 |
-| Nov 26, 2026 | 0 | 0 | 1 | 1 |
-| Nov 25, 2026 | 0 | 0 | 1 | 1 |
 
-*Showing last 30 days. Full history available in the database (273 days total).*
+*Showing last 30 days. Full history available in the database (275 days total).*
 
 **Top Contributors**
 
@@ -3399,7 +3404,7 @@
 
 ## ecolibria/finops-agent-setup
 
-**Summary** (273 days tracked)
+**Summary** (274 days tracked)
 
 | Metric | All-Time Total | Last 14 Days (API) |
 |--------|---------------|-------------------|
@@ -3420,6 +3425,7 @@
 
 | Date | Views | Unique Visitors | Clones | Unique Cloners |
 |------|-------|-----------------|--------|----------------|
+| Dec 25, 2026 | 0 | 0 | 0 | 0 |
 | Dec 24, 2026 | 0 | 0 | 1 | 1 |
 | Dec 23, 2026 | 0 | 0 | 0 | 0 |
 | Dec 22, 2026 | 0 | 0 | 1 | 1 |
@@ -3449,9 +3455,8 @@
 | Nov 28, 2026 | 0 | 0 | 0 | 0 |
 | Nov 27, 2026 | 0 | 0 | 0 | 0 |
 | Nov 26, 2026 | 0 | 0 | 1 | 1 |
-| Nov 25, 2026 | 0 | 0 | 0 | 0 |
 
-*Showing last 30 days. Full history available in the database (273 days total).*
+*Showing last 30 days. Full history available in the database (274 days total).*
 
 **Top Contributors**
 
@@ -3537,53 +3542,53 @@
 
 | Repository | All-Time Views | All-Time Clones | 14d Unique Visitors | Stars |
 |------------|---------------|-----------------|--------------------|----|
-| agent-identity-management | 12,871 | 105,704 | 145 | 73 |
+| agent-identity-management | 12,930 | 108,763 | 145 | 73 |
 | damn-vulnerable-ai-agent | 10,351 | 11,118 | 132 | 158 |
-| hackmyagent | 9,281 | 145,558 | 109 | 100 |
-| opena2a | 6,016 | 69,012 | 71 | 26 |
-| secretless-ai | 5,219 | 15,569 | 44 | 28 |
-| awesome-agent-souls | 4,053 | 1,295 | 100 | 22 |
-| ai-browserguard | 2,179 | 5,023 | 17 | 6 |
-| oasb | 2,016 | 9,395 | 15 | 11 |
+| hackmyagent | 9,329 | 146,618 | 122 | 100 |
+| opena2a | 6,032 | 71,423 | 71 | 27 |
+| secretless-ai | 5,229 | 15,853 | 46 | 28 |
+| awesome-agent-souls | 4,075 | 1,312 | 101 | 23 |
+| ai-browserguard | 2,186 | 5,046 | 19 | 6 |
+| oasb | 2,036 | 9,528 | 22 | 11 |
 | cryptoserve | 1,515 | 8,841 | 18 | 3 |
-| ai-trust | 1,265 | 10,826 | 12 | 4 |
-| atx-conformance | 1,251 | 12,834 | 12 | 1 |
-| nanomind | 1,248 | 4,083 | 7 | 5 |
-| agent-identity-protocol | 1,085 | 4,249 | 19 | 3 |
-| agent-threat-matrix | 1,041 | 3,472 | 4 | 5 |
-| atx-spec | 1,025 | 5,328 | 6 | 1 |
-| agent-governance-spec | 888 | 3,736 | 3 | 2 |
-| arp-guard | 888 | 4,731 | 19 | 4 |
-| agent-authorization-protocol | 859 | 4,850 | 12 | 1 |
-| aicomply | 855 | 5,161 | 7 | 1 |
+| ai-trust | 1,265 | 10,986 | 12 | 4 |
+| nanomind | 1,255 | 4,163 | 8 | 5 |
+| atx-conformance | 1,252 | 12,975 | 13 | 1 |
+| agent-identity-protocol | 1,085 | 4,275 | 19 | 3 |
+| agent-threat-matrix | 1,043 | 3,532 | 5 | 5 |
+| atx-spec | 1,027 | 5,368 | 8 | 1 |
+| arp-guard | 891 | 4,817 | 22 | 4 |
+| agent-governance-spec | 890 | 3,750 | 4 | 2 |
+| agent-authorization-protocol | 860 | 4,885 | 13 | 1 |
+| aicomply | 859 | 5,428 | 10 | 1 |
 | agent-trust-protocol | 754 | 3,942 | 5 | 2 |
-| opena2a-parity | 708 | 6,086 | 4 | 0 |
+| opena2a-parity | 708 | 6,195 | 4 | 0 |
 | a2a-security-examples | 701 | 1,858 | 11 | 3 |
 | github-analytics-tracker | 656 | 5,295 | 5 | 0 |
 | mcp-security-checklist | 462 | 981 | 2 | 2 |
-| did-method-opena2a | 453 | 2,820 | 2 | 1 |
-| a2a-idf-conformance | 452 | 1,333 | 6 | 1 |
+| a2a-idf-conformance | 453 | 1,336 | 5 | 1 |
+| did-method-opena2a | 453 | 2,834 | 2 | 1 |
 | agent-runtime-protection | 448 | 925 | 3 | 2 |
-| homebrew-tap | 419 | 2,389 | 4 | 1 |
-| .github | 388 | 1,140 | 1 | 1 |
+| homebrew-tap | 419 | 2,390 | 4 | 1 |
+| .github | 388 | 1,150 | 1 | 1 |
 | aap-conformance | 280 | 2,660 | 2 | 1 |
-| aiis-signatures | 226 | 1,530 | 7 | 1 |
-| trust-badge-action | 209 | 1,129 | 3 | 2 |
-| aip-conformance | 200 | 3,929 | 7 | 1 |
+| aiis-signatures | 226 | 1,560 | 5 | 1 |
+| trust-badge-action | 209 | 1,140 | 3 | 2 |
+| aip-conformance | 200 | 3,979 | 7 | 1 |
 | .github | 184 | 2,424 | 0 | 0 |
 | crypto-census-data | 181 | 1,002 | 1 | 2 |
-| atp-conformance | 156 | 3,318 | 3 | 1 |
+| atp-conformance | 156 | 3,406 | 3 | 1 |
 | ai-credential-safety | 148 | 336 | 9 | 2 |
-| agent-hardening-guide | 133 | 379 | 11 | 3 |
-| otel-semconv-agent-identity | 90 | 376 | 2 | 2 |
+| agent-hardening-guide | 134 | 381 | 11 | 3 |
+| otel-semconv-agent-identity | 90 | 377 | 2 | 2 |
 | crypto-census-data | 85 | 143 | 0 | 1 |
-| trust-gate | 84 | 527 | 2 | 2 |
+| trust-gate | 84 | 531 | 2 | 2 |
 | a2a-idf-sdk | 82 | 369 | 2 | 1 |
+| ai-safety-txt | 59 | 397 | 2 | 1 |
 | opena2a-website | 54 | 56 | 0 | 0 |
-| ai-safety-txt | 48 | 386 | 1 | 1 |
-| three-party-demo | 37 | 979 | 3 | 1 |
+| three-party-demo | 37 | 983 | 3 | 1 |
 | ai-agent-kill-chain | 25 | 57 | 1 | 2 |
-| enterprise-workforce-agents | 24 | 108 | 0 | 0 |
+| enterprise-workforce-agents | 24 | 109 | 0 | 0 |
 | dvaa-demo-captures | 23 | 176 | 0 | 0 |
 | finops-agent-setup | 22 | 77 | 0 | 0 |
 | agent-delegation-demo | 5 | 2,808 | 0 | 0 |
@@ -3611,29 +3616,29 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 4,186 |
-| Last 30 days | 17,521 |
-| Last 90 days | 49,133 |
-| All time | 87,043 |
+| Last 7 days | 5,285 |
+| Last 30 days | 14,087 |
+| Last 90 days | 49,923 |
+| All time | 88,284 |
 
 **Insights**
-- Average: ~584 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 4,675 downloads
+- Average: ~470 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 2,291 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.33.2 | 1,265 |
-| 0.17.11 | 929 |
-| 0.33.0 | 837 |
-| 0.16.7 | 508 |
-| 0.25.0 | 323 |
-| 0.30.0 | 188 |
-| 0.32.0 | 76 |
-| 0.25.2 | 71 |
-| 0.11.15 | 38 |
-| 0.10.0 | 26 |
+| 0.33.2 | 1,473 |
+| 0.17.11 | 1,214 |
+| 0.33.0 | 1,151 |
+| 0.16.7 | 593 |
+| 0.25.0 | 387 |
+| 0.30.0 | 195 |
+| 0.25.2 | 115 |
+| 0.32.0 | 79 |
+| 0.10.0 | 47 |
+| 0.11.15 | 28 |
 
 ---
 
@@ -3643,22 +3648,22 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 4,540 |
-| Last 30 days | 18,582 |
-| Last 90 days | 50,244 |
-| All time | 59,854 |
+| Last 7 days | 5,600 |
+| Last 30 days | 15,166 |
+| Last 90 days | 51,072 |
+| All time | 61,069 |
 
 **Insights**
-- Average: ~619 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 4,631 downloads
+- Average: ~506 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 2,458 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.0 | 2,406 |
-| 0.2.0 | 2,304 |
-| 0.0.0 | 2 |
+| 0.1.0 | 2,938 |
+| 0.2.0 | 2,816 |
+| 0.0.0 | 1 |
 
 ---
 
@@ -3668,23 +3673,21 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 3,761 |
-| Last 30 days | 16,301 |
-| Last 90 days | 45,731 |
-| All time | 58,687 |
+| Last 7 days | 4,715 |
+| Last 30 days | 12,071 |
+| Last 90 days | 46,353 |
+| All time | 59,775 |
 
 **Insights**
-- Average: ~543 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 5,318 downloads
+- Average: ~402 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 2,089 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.2 | 3,080 |
-| 0.2.0 | 859 |
-| 0.1.0 | 2 |
-| 0.1.1 | 2 |
+| 0.1.2 | 3,767 |
+| 0.2.0 | 1,082 |
 
 ---
 
@@ -3694,23 +3697,23 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 3,936 |
-| Last 30 days | 15,450 |
-| Last 90 days | 38,261 |
-| All time | 49,162 |
+| Last 7 days | 4,894 |
+| Last 30 days | 12,547 |
+| Last 90 days | 39,050 |
+| All time | 50,232 |
 
 **Insights**
-- Average: ~515 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 3,973 downloads
+- Average: ~418 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 2,155 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.3.0 | 2,159 |
-| 0.1.0 | 1,106 |
-| 0.1.1 | 804 |
-| 0.2.0 | 4 |
+| 0.3.0 | 2,666 |
+| 0.1.0 | 1,409 |
+| 0.1.1 | 928 |
+| 0.2.0 | 3 |
 
 ---
 
@@ -3720,24 +3723,22 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 3,380 |
-| Last 30 days | 14,544 |
-| Last 90 days | 38,925 |
-| All time | 45,973 |
+| Last 7 days | 4,198 |
+| Last 30 days | 11,117 |
+| Last 90 days | 39,504 |
+| All time | 46,902 |
 
 **Insights**
-- Average: ~485 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 4,356 downloads
+- Average: ~371 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 1,880 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.3.0 | 2,304 |
-| 0.1.2 | 1,198 |
-| 0.2.0 | 4 |
-| 0.1.0 | 2 |
-| 0.1.1 | 2 |
+| 0.3.0 | 2,817 |
+| 0.1.2 | 1,487 |
+| 0.2.0 | 5 |
 
 ---
 
@@ -3747,23 +3748,23 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 2,457 |
-| Last 30 days | 9,047 |
-| Last 90 days | 31,783 |
-| All time | 38,222 |
+| Last 7 days | 2,961 |
+| Last 30 days | 8,251 |
+| Last 90 days | 32,079 |
+| All time | 38,837 |
 
 **Insights**
-- Average: ~302 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 1,411 downloads
+- Average: ~275 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 1,221 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.1 | 1,849 |
-| 0.1.3 | 705 |
+| 0.1.1 | 2,180 |
+| 0.1.3 | 884 |
 | 0.1.2 | 5 |
-| 0.1.0 | 2 |
+| 0.1.0 | 3 |
 
 ---
 
@@ -3773,52 +3774,53 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 2,661 |
-| Last 30 days | 11,074 |
-| Last 90 days | 29,097 |
-| All time | 35,702 |
+| Last 7 days | 3,278 |
+| Last 30 days | 8,933 |
+| Last 90 days | 29,583 |
+| All time | 36,407 |
 
 **Insights**
-- Average: ~369 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 2,846 downloads
+- Average: ~298 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 1,462 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.3.0 | 2,303 |
-| 0.2.0 | 444 |
+| 0.3.0 | 2,818 |
+| 0.2.0 | 544 |
 | 0.0.0 | 2 |
 | 0.1.0 | 2 |
 
 ---
 
-### @opena2a/aim-sdk v1.3.1
+### @opena2a/aim-sdk v1.4.0
 
 > Agent Identity Management SDK for TypeScript/Node.js
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 2,771 |
-| Last 30 days | 12,050 |
-| Last 90 days | 29,923 |
-| All time | 34,962 |
+| Last 7 days | 3,338 |
+| Last 30 days | 9,871 |
+| Last 90 days | 30,392 |
+| All time | 35,654 |
 
 **Insights**
-- Average: ~402 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 2,871 downloads
+- Average: ~329 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 1,337 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 1.3.1 | 2,414 |
-| 1.0.2 | 400 |
-| 1.0.3 | 80 |
-| 1.0.1 | 10 |
-| 1.0.0 | 3 |
-| 1.3.0 | 3 |
-| 1.2.0 | 2 |
+| 1.3.1 | 2,920 |
+| 1.0.2 | 444 |
+| 1.0.3 | 79 |
+| 1.0.1 | 9 |
+| 1.2.0 | 4 |
+| 1.1.0 | 3 |
+| 1.0.0 | 2 |
+| 1.3.0 | 2 |
 
 ---
 
@@ -3828,29 +3830,29 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 1,571 |
-| Last 30 days | 6,742 |
-| Last 90 days | 18,566 |
-| All time | 34,490 |
+| Last 7 days | 1,977 |
+| Last 30 days | 5,137 |
+| Last 90 days | 18,808 |
+| All time | 34,924 |
 
 **Insights**
-- Average: ~225 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 2,039 downloads
+- Average: ~171 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 918 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.2.25 | 939 |
-| 0.2.23 | 507 |
-| 0.7.6 | 125 |
-| 0.1.3 | 41 |
-| 0.7.5 | 19 |
-| 0.1.1 | 13 |
-| 0.2.9 | 10 |
-| 0.2.15 | 3 |
-| 0.4.0 | 3 |
+| 0.2.25 | 1,221 |
+| 0.2.23 | 592 |
+| 0.7.6 | 116 |
+| 0.1.3 | 31 |
+| 0.7.5 | 18 |
+| 0.1.1 | 8 |
+| 0.2.9 | 4 |
 | 0.5.0 | 3 |
+| 0.1.0 | 2 |
+| 0.3.1 | 2 |
 
 ---
 
@@ -3860,26 +3862,26 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 2,447 |
-| Last 30 days | 9,186 |
-| Last 90 days | 24,511 |
-| All time | 32,229 |
+| Last 7 days | 2,881 |
+| Last 30 days | 8,293 |
+| Last 90 days | 24,958 |
+| All time | 32,774 |
 
 **Insights**
-- Average: ~306 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 1,438 downloads
+- Average: ~276 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 1,224 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.5.2 | 1,853 |
-| 0.4.0 | 586 |
-| 0.5.1 | 106 |
-| 0.2.0 | 16 |
-| 0.5.0 | 7 |
-| 0.1.0 | 3 |
-| 0.3.0 | 3 |
+| 0.5.2 | 2,190 |
+| 0.4.0 | 683 |
+| 0.5.1 | 95 |
+| 0.2.0 | 14 |
+| 0.5.0 | 6 |
+| 0.1.0 | 2 |
+| 0.3.0 | 2 |
 
 ---
 
@@ -3889,24 +3891,23 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 2,546 |
-| Last 30 days | 10,163 |
-| Last 90 days | 27,113 |
-| All time | 31,312 |
+| Last 7 days | 3,116 |
+| Last 30 days | 8,474 |
+| Last 90 days | 27,581 |
+| All time | 31,971 |
 
 **Insights**
-- Average: ~339 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 2,348 downloads
+- Average: ~282 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 1,344 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.3.0 | 2,633 |
-| 0.4.0 | 44 |
-| 0.2.0 | 9 |
-| 0.1.1 | 2 |
-| 0.1.0 | 1 |
+| 0.3.0 | 3,150 |
+| 0.4.0 | 48 |
+| 0.2.0 | 6 |
+| 0.1.1 | 1 |
 
 ---
 
@@ -3916,29 +3917,29 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 1,256 |
-| Last 30 days | 6,123 |
-| Last 90 days | 15,758 |
-| All time | 29,197 |
+| Last 7 days | 1,611 |
+| Last 30 days | 4,469 |
+| Last 90 days | 15,979 |
+| All time | 29,586 |
 
 **Insights**
-- Average: ~204 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 2,043 downloads
+- Average: ~149 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 730 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.23.0 | 1,103 |
-| 0.14.1 | 108 |
-| 0.11.4 | 12 |
-| 0.22.0 | 10 |
-| 0.21.3 | 9 |
-| 0.22.1 | 9 |
-| 0.17.1 | 6 |
-| 0.21.2 | 6 |
-| 0.3.0 | 6 |
-| 0.21.1 | 5 |
+| 0.23.0 | 1,427 |
+| 0.14.1 | 131 |
+| 0.22.1 | 7 |
+| 0.11.4 | 6 |
+| 0.17.1 | 5 |
+| 0.21.3 | 5 |
+| 0.22.0 | 5 |
+| 0.21.2 | 4 |
+| 0.12.7 | 3 |
+| 0.15.1 | 3 |
 
 ---
 
@@ -3948,22 +3949,21 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 1,112 |
-| Last 30 days | 4,072 |
-| Last 90 days | 17,735 |
-| All time | 27,551 |
+| Last 7 days | 1,316 |
+| Last 30 days | 3,761 |
+| Last 90 days | 17,820 |
+| All time | 27,840 |
 
 **Insights**
-- Average: ~136 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 600 downloads
+- Average: ~125 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 494 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.2 | 1,176 |
-| 0.1.0 | 53 |
-| 0.1.1 | 1 |
+| 0.1.2 | 1,369 |
+| 0.1.0 | 32 |
 
 ---
 
@@ -3973,21 +3973,21 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 1,227 |
-| Last 30 days | 5,339 |
-| Last 90 days | 14,354 |
-| All time | 18,636 |
+| Last 7 days | 1,572 |
+| Last 30 days | 3,703 |
+| Last 90 days | 14,586 |
+| All time | 19,020 |
 
 **Insights**
-- Average: ~178 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 2,020 downloads
+- Average: ~123 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 707 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.1 | 1,240 |
-| 0.1.0 | 22 |
+| 0.1.1 | 1,569 |
+| 0.1.0 | 42 |
 
 ---
 
@@ -3997,21 +3997,21 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 1,203 |
-| Last 30 days | 5,227 |
-| Last 90 days | 13,802 |
-| All time | 17,782 |
+| Last 7 days | 1,525 |
+| Last 30 days | 3,563 |
+| Last 90 days | 14,009 |
+| All time | 18,140 |
 
 **Insights**
-- Average: ~174 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 2,022 downloads
+- Average: ~119 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 692 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.1 | 1,227 |
-| 0.1.0 | 14 |
+| 0.1.1 | 1,542 |
+| 0.1.0 | 19 |
 
 ---
 
@@ -4021,28 +4021,29 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 1,117 |
-| Last 30 days | 5,236 |
-| Last 90 days | 12,624 |
-| All time | 16,155 |
+| Last 7 days | 1,919 |
+| Last 30 days | 4,025 |
+| Last 90 days | 13,284 |
+| All time | 16,967 |
 
 **Insights**
-- Average: ~175 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 2,023 downloads
+- Average: ~134 downloads/day (last 30 days)
+- Peak: Dec 25, 2026 with 812 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 2.2.3 | 1,119 |
-| 2.2.0 | 9 |
+| 2.2.3 | 1,491 |
+| 2.3.0 | 221 |
+| 2.3.1 | 167 |
+| 2.2.0 | 14 |
+| 2.2.2 | 8 |
+| 2.0.0 | 5 |
 | 2.1.0 | 5 |
-| 2.0.0 | 3 |
-| 2.2.2 | 3 |
-| 0.0.0 | 2 |
-| 0.1.1 | 2 |
-| 1.0.0 | 2 |
-| 2.2.1 | 2 |
+| 0.0.0 | 4 |
+| 0.1.1 | 4 |
+| 1.0.0 | 4 |
 
 ---
 
@@ -4052,29 +4053,29 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 195 |
-| Last 30 days | 1,145 |
-| Last 90 days | 2,085 |
-| All time | 15,193 |
+| Last 7 days | 239 |
+| Last 30 days | 1,195 |
+| Last 90 days | 2,128 |
+| All time | 15,243 |
 
 **Insights**
-- Average: ~38 downloads/day (last 30 days)
+- Average: ~40 downloads/day (last 30 days)
 - Peak: Dec 13, 2026 with 239 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.10.13 | 109 |
+| 0.10.13 | 151 |
 | 0.10.12 | 4 |
 | 0.5.1 | 4 |
-| 0.8.26 | 4 |
-| 0.1.2 | 3 |
-| 0.10.11 | 3 |
-| 0.2.0 | 3 |
-| 0.3.9 | 3 |
-| 0.4.0 | 3 |
 | 0.7.2 | 3 |
+| 0.1.2 | 2 |
+| 0.10.11 | 2 |
+| 0.2.0 | 2 |
+| 0.3.9 | 2 |
+| 0.4.0 | 2 |
+| 0.5.12 | 2 |
 
 ---
 
@@ -4084,21 +4085,21 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 444 |
-| Last 30 days | 1,833 |
-| Last 90 days | 4,191 |
-| All time | 6,356 |
+| Last 7 days | 550 |
+| Last 30 days | 1,402 |
+| Last 90 days | 4,269 |
+| All time | 6,464 |
 
 **Insights**
-- Average: ~61 downloads/day (last 30 days)
-- Peak: Nov 26, 2026 with 539 downloads
+- Average: ~47 downloads/day (last 30 days)
+- Peak: Dec 24, 2026 with 253 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.1 | 458 |
-| 0.1.0 | 2 |
+| 0.1.1 | 551 |
+| 0.1.0 | 1 |
 
 ---
 
@@ -4108,29 +4109,29 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 87 |
-| Last 30 days | 562 |
-| Last 90 days | 1,188 |
-| All time | 3,636 |
+| Last 7 days | 117 |
+| Last 30 days | 586 |
+| Last 90 days | 1,212 |
+| All time | 3,667 |
 
 **Insights**
-- Average: ~19 downloads/day (last 30 days)
+- Average: ~20 downloads/day (last 30 days)
 - Peak: Dec 13, 2026 with 61 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.9.2 | 78 |
-| 0.9.1 | 6 |
-| 0.6.0 | 2 |
-| 0.6.1 | 2 |
+| 0.9.2 | 100 |
+| 0.9.1 | 5 |
 | 0.6.2 | 2 |
 | 0.7.4 | 2 |
 | 0.8.2 | 2 |
-| 0.9.0 | 2 |
+| 0.6.0 | 1 |
+| 0.6.1 | 1 |
 | 0.7.0 | 1 |
 | 0.7.1 | 1 |
+| 0.7.2 | 1 |
 
 ---
 
@@ -4168,29 +4169,48 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 33 |
-| Last 30 days | 295 |
-| Last 90 days | 546 |
+| Last 7 days | 30 |
+| Last 30 days | 287 |
+| Last 90 days | 539 |
 | All time | 2,885 |
 
 **Insights**
-- Average: ~10 downloads/day (last 30 days)
+- Average: ~10 downloads/day (last 29 days)
 - Peak: Dec 14, 2026 with 52 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.6.0 | 28 |
-| 0.5.0 | 6 |
-| 0.3.4 | 4 |
-| 0.1.3 | 3 |
-| 0.2.1 | 3 |
-| 0.4.0 | 3 |
-| 0.1.0 | 2 |
-| 0.1.1 | 2 |
-| 0.1.2 | 1 |
-| 0.2.0 | 1 |
+| 0.6.0 | 23 |
+| 0.5.0 | 8 |
+| 0.4.0 | 5 |
+| 0.3.4 | 3 |
+| 0.1.3 | 1 |
+| 0.2.1 | 1 |
+
+---
+
+### arp-guard v0.3.0
+
+> Agent Runtime Protection — LLM-assisted behavioral monitoring, anomaly detection, and enforcement for AI agents.
+
+| Period | Downloads |
+|--------|-----------|
+| Last 7 days | 206 |
+| Last 30 days | 410 |
+| Last 90 days | 1,573 |
+| All time | 2,043 |
+
+**Insights**
+- Average: ~14 downloads/day (last 30 days)
+- Peak: Dec 10, 2026 with 82 downloads
+
+**Downloads by Version** (last week)
+
+| Version | Downloads |
+|---------|-----------|
+| 0.3.0 | 213 |
 
 ---
 
@@ -4202,44 +4222,21 @@
 |--------|-----------|
 | Last 7 days | 0 |
 | Last 30 days | 64 |
-| Last 90 days | 829 |
+| Last 90 days | 825 |
 | All time | 2,004 |
 
 **Insights**
-- Average: ~3 downloads/day (last 19 days)
+- Average: ~4 downloads/day (last 18 days)
 - Peak: Dec 13, 2026 with 12 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.3 | 16 |
-| 0.1.0 | 12 |
-| 0.1.1 | 3 |
-| 0.1.2 | 3 |
-
----
-
-### arp-guard v0.3.0
-
-> Agent Runtime Protection — LLM-assisted behavioral monitoring, anomaly detection, and enforcement for AI agents.
-
-| Period | Downloads |
-|--------|-----------|
-| Last 7 days | 147 |
-| Last 30 days | 353 |
-| Last 90 days | 1,507 |
-| All time | 1,977 |
-
-**Insights**
-- Average: ~12 downloads/day (last 30 days)
-- Peak: Dec 10, 2026 with 82 downloads
-
-**Downloads by Version** (last week)
-
-| Version | Downloads |
-|---------|-----------|
-| 0.3.0 | 148 |
+| 0.1.3 | 26 |
+| 0.1.0 | 19 |
+| 0.1.1 | 2 |
+| 0.1.2 | 2 |
 
 ---
 
@@ -4249,24 +4246,24 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 2 |
-| Last 30 days | 146 |
-| Last 90 days | 336 |
-| All time | 1,454 |
+| Last 7 days | 19 |
+| Last 30 days | 162 |
+| Last 90 days | 353 |
+| All time | 1,471 |
 
 **Insights**
-- Average: ~5 downloads/day (last 28 days)
+- Average: ~5 downloads/day (last 30 days)
 - Peak: Dec 13, 2026 with 22 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.4.0 | 5 |
-| 0.3.1 | 2 |
+| 0.4.0 | 10 |
+| 0.3.1 | 3 |
+| 0.1.1 | 2 |
+| 0.2.0 | 2 |
 | 0.1.0 | 1 |
-| 0.1.1 | 1 |
-| 0.2.0 | 1 |
 | 0.3.0 | 1 |
 
 ---
@@ -4286,7 +4283,7 @@
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.0 | 8 |
+| 0.1.0 | 15 |
 | 0.1.1 | 4 |
 
 ---
@@ -4299,16 +4296,15 @@
 |--------|-----------|
 | Last 7 days | 0 |
 | Last 30 days | 0 |
-| Last 90 days | 255 |
+| Last 90 days | 249 |
 | All time | 1,049 |
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.0 | 7 |
+| 0.1.0 | 12 |
 | 0.1.2 | 5 |
-| 0.1.1 | 1 |
 
 ---
 
@@ -4319,21 +4315,21 @@
 | Period | Downloads |
 |--------|-----------|
 | Last 7 days | 16 |
-| Last 30 days | 101 |
+| Last 30 days | 100 |
 | Last 90 days | 293 |
 | All time | 950 |
 
 **Insights**
-- Average: ~3 downloads/day (last 30 days)
+- Average: ~3 downloads/day (last 29 days)
 - Peak: Dec 13, 2026 with 11 downloads
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.3.0 | 19 |
-| 0.1.0 | 1 |
-| 0.2.0 | 1 |
+| 0.3.0 | 32 |
+| 0.1.0 | 2 |
+| 0.2.0 | 2 |
 
 ---
 
@@ -4364,20 +4360,20 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 4 |
-| Last 30 days | 52 |
+| Last 7 days | 3 |
+| Last 30 days | 51 |
 | Last 90 days | 101 |
 | All time | 479 |
 
 **Insights**
-- Average: ~2 downloads/day (last 28 days)
+- Average: ~2 downloads/day (last 27 days)
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.0 | 6 |
-| 0.0.0 | 3 |
+| 0.1.0 | 5 |
+| 0.0.0 | 2 |
 
 ---
 
@@ -4389,18 +4385,18 @@
 |--------|-----------|
 | Last 7 days | 0 |
 | Last 30 days | 53 |
-| Last 90 days | 91 |
+| Last 90 days | 88 |
 | All time | 447 |
 
 **Insights**
-- Average: ~2 downloads/day (last 24 days)
+- Average: ~2 downloads/day (last 23 days)
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.0 | 5 |
-| 0.0.0 | 4 |
+| 0.1.0 | 7 |
+| 0.0.0 | 3 |
 
 ---
 
@@ -4453,18 +4449,18 @@
 |--------|-----------|
 | Last 7 days | 0 |
 | Last 30 days | 15 |
-| Last 90 days | 59 |
+| Last 90 days | 56 |
 | All time | 422 |
 
 **Insights**
-- Average: ~1 downloads/day (last 14 days)
+- Average: ~1 downloads/day (last 13 days)
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
 | 0.1.0 | 6 |
-| 0.0.0 | 3 |
+| 0.0.0 | 2 |
 
 ---
 
@@ -4476,18 +4472,18 @@
 |--------|-----------|
 | Last 7 days | 0 |
 | Last 30 days | 31 |
-| Last 90 days | 57 |
+| Last 90 days | 54 |
 | All time | 409 |
 
 **Insights**
-- Average: ~2 downloads/day (last 19 days)
+- Average: ~2 downloads/day (last 18 days)
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.0 | 4 |
-| 0.0.0 | 3 |
+| 0.1.0 | 3 |
+| 0.0.0 | 2 |
 
 ---
 
@@ -4499,15 +4495,15 @@
 |--------|-----------|
 | Last 7 days | 0 |
 | Last 30 days | 0 |
-| Last 90 days | 15 |
+| Last 90 days | 12 |
 | All time | 376 |
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
-| 0.1.0 | 3 |
-| 0.0.0 | 2 |
+| 0.1.0 | 2 |
+| 0.0.0 | 1 |
 
 ---
 
@@ -4523,14 +4519,13 @@
 | All time | 373 |
 
 **Insights**
-- Average: ~2 downloads/day (last 21 days)
+- Average: ~2 downloads/day (last 20 days)
 
 **Downloads by Version** (last week)
 
 | Version | Downloads |
 |---------|-----------|
 | 0.1.1 | 5 |
-| 0.1.0 | 1 |
 
 ---
 
@@ -4551,6 +4546,28 @@
 |---------|-----------|
 | 0.1.1 | 63 |
 | 0.1.0 | 2 |
+
+---
+
+### @opena2a/oa2a v0.1.0
+
+> OpenA2A Registry trust query CLI
+
+| Period | Downloads |
+|--------|-----------|
+| Last 7 days | 4 |
+| Last 30 days | 37 |
+| Last 90 days | 74 |
+| All time | 310 |
+
+**Insights**
+- Average: ~1 downloads/day (last 30 days)
+
+**Downloads by Version** (last week)
+
+| Version | Downloads |
+|---------|-----------|
+| 0.1.0 | 5 |
 
 ---
 
@@ -4593,25 +4610,6 @@
 
 ---
 
-### @opena2a/oa2a v0.1.0
-
-> OpenA2A Registry trust query CLI
-
-| Period | Downloads |
-|--------|-----------|
-| Last 7 days | 0 |
-| Last 30 days | 0 |
-| Last 90 days | 34 |
-| All time | 269 |
-
-**Downloads by Version** (last week)
-
-| Version | Downloads |
-|---------|-----------|
-| 0.1.0 | 4 |
-
----
-
 ### opena2a v
 
 | Period | Downloads |
@@ -4631,10 +4629,10 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 234 |
-| Last 30 days | 1,411 |
-| Last 90 days | 3,463 |
-| All time | 16,296 |
+| Last 7 days | 228 |
+| Last 30 days | 1,419 |
+| Last 90 days | 3,411 |
+| All time | 16,317 |
 
 **Insights**
 - Average: ~47 downloads/day (last 30 days)
@@ -4646,7 +4644,7 @@
 |---------------|-----------|
 | 3.11 | 143 |
 | 3.14 | 71 |
-| 3.12 | 61 |
+| 3.12 | 62 |
 | 3.10 | 28 |
 | 3.13 | 18 |
 | 3.9 | 10 |
@@ -4657,8 +4655,8 @@
 
 | OS | Downloads |
 |----|----------|
-| null | 1,247 |
-| Linux | 232 |
+| null | 1,250 |
+| Linux | 233 |
 | Darwin | 88 |
 | Windows | 16 |
 
@@ -4670,10 +4668,10 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 96 |
-| Last 30 days | 624 |
-| Last 90 days | 1,617 |
-| All time | 8,201 |
+| Last 7 days | 108 |
+| Last 30 days | 643 |
+| Last 90 days | 1,649 |
+| All time | 8,237 |
 
 **Insights**
 - Average: ~21 downloads/day (last 30 days)
@@ -4693,7 +4691,7 @@
 
 | OS | Downloads |
 |----|----------|
-| null | 377 |
+| null | 386 |
 | Linux | 226 |
 | Darwin | 16 |
 | Windows | 4 |
@@ -4706,10 +4704,10 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 101 |
-| Last 30 days | 515 |
-| Last 90 days | 1,353 |
-| All time | 6,925 |
+| Last 7 days | 100 |
+| Last 30 days | 523 |
+| Last 90 days | 1,371 |
+| All time | 6,945 |
 
 **Insights**
 - Average: ~18 downloads/day (last 29 days)
@@ -4730,7 +4728,7 @@
 
 | OS | Downloads |
 |----|----------|
-| null | 314 |
+| null | 324 |
 | Linux | 230 |
 | Darwin | 20 |
 | Windows | 15 |
@@ -4743,13 +4741,13 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 72 |
-| Last 30 days | 349 |
-| Last 90 days | 991 |
-| All time | 4,541 |
+| Last 7 days | 75 |
+| Last 30 days | 364 |
+| Last 90 days | 1,004 |
+| All time | 4,556 |
 
 **Insights**
-- Average: ~12 downloads/day (last 29 days)
+- Average: ~12 downloads/day (last 30 days)
 - Peak: Dec 11, 2026 with 37 downloads
 
 **Downloads by Python Version**
@@ -4766,7 +4764,7 @@
 
 | OS | Downloads |
 |----|----------|
-| null | 252 |
+| null | 260 |
 | Linux | 222 |
 | Darwin | 18 |
 | Windows | 5 |
@@ -4779,10 +4777,10 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 85 |
-| Last 30 days | 439 |
-| Last 90 days | 1,064 |
-| All time | 3,851 |
+| Last 7 days | 83 |
+| Last 30 days | 444 |
+| Last 90 days | 1,055 |
+| All time | 3,860 |
 
 **Insights**
 - Average: ~15 downloads/day (last 29 days)
@@ -4802,7 +4800,7 @@
 
 | OS | Downloads |
 |----|----------|
-| null | 354 |
+| null | 344 |
 | Linux | 16 |
 | Darwin | 9 |
 | Windows | 5 |
@@ -4815,13 +4813,13 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 60 |
-| Last 30 days | 329 |
-| Last 90 days | 851 |
-| All time | 3,621 |
+| Last 7 days | 69 |
+| Last 30 days | 345 |
+| Last 90 days | 872 |
+| All time | 3,643 |
 
 **Insights**
-- Average: ~11 downloads/day (last 30 days)
+- Average: ~12 downloads/day (last 30 days)
 - Peak: Dec 11, 2026 with 34 downloads
 
 **Downloads by Python Version**
@@ -4837,7 +4835,7 @@
 
 | OS | Downloads |
 |----|----------|
-| null | 257 |
+| null | 262 |
 | Linux | 21 |
 | Windows | 2 |
 
@@ -4849,13 +4847,13 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 7 days | 28 |
-| Last 30 days | 234 |
-| Last 90 days | 539 |
-| All time | 2,513 |
+| Last 7 days | 35 |
+| Last 30 days | 244 |
+| Last 90 days | 549 |
+| All time | 2,523 |
 
 **Insights**
-- Average: ~8 downloads/day (last 28 days)
+- Average: ~8 downloads/day (last 29 days)
 - Peak: Dec 5, 2026 with 25 downloads
 
 **Downloads by Python Version**
@@ -4870,7 +4868,7 @@
 
 | OS | Downloads |
 |----|----------|
-| null | 132 |
+| null | 133 |
 | Linux | 7 |
 | Windows | 2 |
 

@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-26T06:04:08.729Z",
+  "lastUpdated": "2026-12-27T06:04:04.833Z",
   "package": "@opena2a/aim-sdk",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "stats": {
-    "allTimeDownloads": 34962,
-    "last30Days": 12050
+    "allTimeDownloads": 35654,
+    "last30Days": 9871
   }
 }

@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-26T06:04:47.489Z",
+  "lastUpdated": "2026-12-27T06:04:39.300Z",
   "repository": "opena2a-standards/a2a-idf-conformance",
   "stats": {
     "allTime": {
-      "views": 452,
-      "clones": 1333
+      "views": 453,
+      "clones": 1336
     },
     "recent14Days": {
-      "views": 6,
-      "viewsUnique": 6,
-      "clones": 32,
-      "clonesUnique": 24
+      "views": 5,
+      "viewsUnique": 5,
+      "clones": 35,
+      "clonesUnique": 26
     },
     "stars": 1,
     "forks": 1

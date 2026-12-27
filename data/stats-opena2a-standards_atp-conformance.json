@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-26T06:04:47.500Z",
+  "lastUpdated": "2026-12-27T06:04:39.308Z",
   "repository": "opena2a-standards/atp-conformance",
   "stats": {
     "allTime": {
       "views": 156,
-      "clones": 3318
+      "clones": 3406
     },
     "recent14Days": {
       "views": 3,
       "viewsUnique": 3,
-      "clones": 257,
-      "clonesUnique": 42
+      "clones": 341,
+      "clonesUnique": 68
     },
     "stars": 1,
     "forks": 0
