@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-28T06:04:56.401Z",
+  "lastUpdated": "2026-12-29T06:05:12.842Z",
   "repository": "opena2a-org/arp-guard",
   "stats": {
     "allTime": {
-      "views": 891,
-      "clones": 4856
+      "views": 897,
+      "clones": 4919
     },
     "recent14Days": {
-      "views": 47,
-      "viewsUnique": 22,
-      "clones": 535,
-      "clonesUnique": 152
+      "views": 45,
+      "viewsUnique": 19,
+      "clones": 540,
+      "clonesUnique": 160
     },
     "stars": 4,
     "forks": 1
