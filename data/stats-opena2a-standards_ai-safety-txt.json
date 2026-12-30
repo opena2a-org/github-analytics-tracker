@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-29T06:05:12.848Z",
+  "lastUpdated": "2026-12-30T06:05:14.885Z",
   "repository": "opena2a-standards/ai-safety-txt",
   "stats": {
     "allTime": {
       "views": 60,
-      "clones": 408
+      "clones": 410
     },
     "recent14Days": {
       "views": 12,
       "viewsUnique": 3,
-      "clones": 43,
-      "clonesUnique": 28
+      "clones": 45,
+      "clonesUnique": 29
     },
     "stars": 2,
     "forks": 1

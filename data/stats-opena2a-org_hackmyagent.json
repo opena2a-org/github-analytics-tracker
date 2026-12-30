@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-29T06:05:12.843Z",
+  "lastUpdated": "2026-12-30T06:05:14.878Z",
   "repository": "opena2a-org/hackmyagent",
   "stats": {
     "allTime": {
-      "views": 9378,
-      "clones": 148732
+      "views": 9437,
+      "clones": 151333
     },
     "recent14Days": {
-      "views": 268,
-      "viewsUnique": 128,
-      "clones": 5917,
-      "clonesUnique": 657
+      "views": 305,
+      "viewsUnique": 137,
+      "clones": 8416,
+      "clonesUnique": 857
     },
     "stars": 100,
     "forks": 17
