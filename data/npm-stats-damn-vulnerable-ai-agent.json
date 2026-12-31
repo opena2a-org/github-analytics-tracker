@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-30T06:04:37.182Z",
+  "lastUpdated": "2026-12-31T06:04:34.306Z",
   "package": "damn-vulnerable-ai-agent",
-  "version": "0.9.2",
+  "version": "0.10.0",
   "stats": {
-    "allTimeDownloads": 3722,
-    "last30Days": 588
+    "allTimeDownloads": 3745,
+    "last30Days": 604
   }
 }

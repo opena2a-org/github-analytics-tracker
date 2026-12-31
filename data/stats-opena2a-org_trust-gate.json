@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-30T06:05:14.883Z",
+  "lastUpdated": "2026-12-31T06:05:12.318Z",
   "repository": "opena2a-org/trust-gate",
   "stats": {
     "allTime": {
       "views": 84,
-      "clones": 542
+      "clones": 546
     },
     "recent14Days": {
-      "views": 2,
-      "viewsUnique": 2,
+      "views": 1,
+      "viewsUnique": 1,
       "clones": 47,
-      "clonesUnique": 33
+      "clonesUnique": 32
     },
     "stars": 2,
     "forks": 0
