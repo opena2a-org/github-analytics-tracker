@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-31T06:05:12.309Z",
+  "lastUpdated": "2027-01-01T06:04:46.944Z",
   "repository": "opena2a-standards/agent-identity-protocol",
   "stats": {
     "allTime": {
-      "views": 1092,
-      "clones": 4534
+      "views": 1096,
+      "clones": 4628
     },
     "recent14Days": {
-      "views": 27,
-      "viewsUnique": 20,
-      "clones": 609,
-      "clonesUnique": 112
+      "views": 30,
+      "viewsUnique": 21,
+      "clones": 697,
+      "clonesUnique": 117
     },
     "stars": 4,
     "forks": 1

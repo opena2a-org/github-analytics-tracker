@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-31T06:05:12.308Z",
+  "lastUpdated": "2027-01-01T06:04:46.944Z",
   "repository": "opena2a-org/agent-hardening-guide",
   "stats": {
     "allTime": {
       "views": 135,
-      "clones": 397
+      "clones": 413
     },
     "recent14Days": {
-      "views": 11,
-      "viewsUnique": 10,
-      "clones": 29,
-      "clonesUnique": 20
+      "views": 8,
+      "viewsUnique": 8,
+      "clones": 45,
+      "clonesUnique": 24
     },
     "stars": 3,
     "forks": 2
