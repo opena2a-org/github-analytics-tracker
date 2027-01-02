@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2027-01-01T06:04:46.951Z",
+  "lastUpdated": "2027-01-02T06:04:43.758Z",
   "repository": "opena2a-standards/otel-semconv-agent-identity",
   "stats": {
     "allTime": {
       "views": 91,
-      "clones": 394
+      "clones": 397
     },
     "recent14Days": {
-      "views": 3,
-      "viewsUnique": 3,
-      "clones": 26,
-      "clonesUnique": 21
+      "views": 2,
+      "viewsUnique": 2,
+      "clones": 29,
+      "clonesUnique": 22
     },
     "stars": 2,
     "forks": 0
